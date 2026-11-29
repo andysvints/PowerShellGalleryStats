@@ -1,72 +1,72 @@
 [
   {
-    "id": "Avm.Authoring",
-    "Owners": "jtracey93msft,jaredfholgate",
-    "Description": "Cross-platform PowerShell CLI for Azure Verified Modules authors. Check and fix Terraform modules locally, then validate changes before opening a pull request. Includes formatting, linting, policy checks, and Terraform validation.",
-    "Score": 90,
-    "Published": "2026-11-27T19:22:12.41"
+    "id": "TaffarelJr.Tally",
+    "Owners": "TaffarelJr",
+    "Description": "Tagged counters for PowerShell scripts: add to the count of each tag you choose, read every count as a name and a value to sort, total, show or hand to another process, or clear them.",
+    "Score": 75,
+    "Published": "2026-11-28T01:51:26.13"
   },
   {
-    "id": "ThemisRules",
-    "Owners": "DavidPrietoDev",
-    "Description": "Audit and harden Windows with JSON policies. Ships a Windows 10/11 workstation baseline (L1-L3: UAC, credentials, SMB, RDP, printing, Kerberos, Credential Guard, audit policy, password and lockout policy, user rights, Defender and attack surface reduction, firewall, services) and 19 rule types (registry, services, features, audit and security policy, user rights, firewall profiles and rules, Defender settings, DNS over HTTPS, AppLocker, scheduled tasks, root certificates, event logs, local groups, protected folders, file signatures, processes and checks). Reads facts about the machine itself (Secure Boot, BitLocker, memory integrity, antivirus, updates) for conditions and checks. Audit or Enforce (-WhatIf), single rules or batches for tools that keep their own history, backups to undo Enforce, exceptions, severities, and JSON, CSV or HTML reports with weighted scores.",
+    "id": "TaffarelJr.FileText",
+    "Owners": "TaffarelJr",
+    "Description": "Reads and writes text files for scripts that rewrite text without disturbing it: the line ending a piece of text uses, the encoding a file is in from its byte order mark, a file's content, encoding and line ending together, decoded strictly so that invalid text is refused, text written back in the encoding and line ending the file already had, a token replaced in a file's content without disturbing either, and a token replaced across the contents and names under a folder.",
     "Score": 75,
-    "Published": "2026-11-27T10:15:41.72"
+    "Published": "2026-11-28T01:56:04.66"
   },
   {
-    "id": "HermesConsoleUI",
-    "Owners": "DavidPrietoDev",
-    "Description": "Console UI components for PowerShell scripts: titles, status messages, tables, lists, trees, charts, panels, menus, prompts and side-by-side layouts, with color themes and localized prompts (en-US, es-ES, fr-FR). No dependencies. Windows PowerShell 5.1 and PowerShell 7+.",
+    "id": "MSCKite.Azure.Platform",
+    "Owners": "MSc356Admin",
+    "Description": "Lightweight automation for Azure platform engineering, developer enablement, and cloud operations.",
     "Score": 75,
-    "Published": "2026-11-27T10:15:57.027"
+    "Published": "2026-11-28T13:42:29.85"
   },
   {
-    "id": "ArgosCCF",
-    "Owners": "DavidPrietoDev",
-    "Description": "Secure logging for PowerShell scripts. Passwords, tokens and keys are redacted before anything is written: key/value pairs and JSON, connection strings, credentials in URLs, Authorization headers, private keys, GitHub, AWS, Slack, Stripe, Google and npm tokens, values you register with Register-CCFSecret, your own patterns, and random-looking strings. Every rule has a time limit and fails closed. Entries cannot be forged, security and audit records go to their own files, chained logs show any line changed or deleted (also across rotation), and logs are kept per user, outside the module folder. The redaction also works on its own: put Protect-CCFSensitiveData in front of any other logger, or clean transcripts with Protect-CCFLogFile. Windows PowerShell 5.1 and PowerShell 7+, no dependencies.",
+    "id": "EvergreenUI",
+    "Owners": "aaronparker",
+    "Description": "EvergreenUI and the Evergreen Workbench is WPF graphical frontend for the Evergreen PowerShell module. Provides a Windows-only GUI for Find-EvergreenApp, Get-EvergreenApp, Save-EvergreenApp, and Evergreen library management cmdlets. The Evergreen Workbench also supports packaging apps for Microsoft Intune and Nerdio Manager Shell Apps, and installing apps locally using Evergreen.",
     "Score": 75,
-    "Published": "2026-11-27T10:15:44.713"
+    "Published": "2026-11-28T21:23:47.627"
   },
   {
-    "id": "PwrSvg",
-    "Owners": "OscarCalvo",
-    "Description": "PowerShell module for rendering SVG files to raw image buffers using SkiaSharp, optimized for terminal and pipeline integration.",
+    "id": "XDRInternals",
+    "Owners": "FBader",
+    "Description": "The unofficial API cmdlet to interact with the Microsoft Defender XDR portal",
     "Score": 75,
-    "Published": "2026-11-27T23:03:35.7"
+    "Published": "2026-11-28T19:41:20.57"
   },
   {
-    "id": "AWS.Tools.BCMDashboards",
-    "Owners": "aws-dotnet-sdk-team",
-    "Description": "The BCMDashboards module of AWS Tools for PowerShell lets developers and administrators manage AWS Billing and Cost Management Dashboards from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
+    "id": "BridgeWatcher",
+    "Owners": "JCAP",
+    "Description": "Παρακολούθηση κατάστασης γεφυρών Ισθμίας & Ποσειδωνίας, με υποστήριξη OCR και ειδοποιήσεις Pushover.",
     "Score": 75,
-    "Published": "2026-11-27T20:33:11.57"
+    "Published": "2026-11-28T19:31:25.893"
   },
   {
-    "id": "AWS.Tools.BCMRecommendedActions",
-    "Owners": "aws-dotnet-sdk-team",
-    "Description": "The BCMRecommendedActions module of AWS Tools for PowerShell lets developers and administrators manage AWS Billing And Cost Management Recommended Actions from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
-    "Score": 75,
-    "Published": "2026-11-27T20:32:29.87"
+    "id": "MergeTagCheck",
+    "Owners": "onegtmlab",
+    "Description": "Check a text template with {{ merge_tags }} against a CSV before you send: which tags have no column, how many rows leave a tag blank, and how many rows are ready. Offline.",
+    "Score": 70,
+    "Published": "2026-11-29T00:10:57.897"
   },
   {
-    "id": "AWS.Tools.ARCRegionswitch",
-    "Owners": "aws-dotnet-sdk-team",
-    "Description": "The ARCRegionswitch module of AWS Tools for PowerShell lets developers and administrators manage ARC - Region switch from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
-    "Score": 75,
-    "Published": "2026-11-27T20:33:08.66"
+    "id": "TerritorySplit",
+    "Owners": "onegtmlab",
+    "Description": "Split an account list into balanced sales territories by account count or by a weight such as ARR, optionally keeping a region together, and measure how even the split is. Offline and deterministic.",
+    "Score": 70,
+    "Published": "2026-11-28T13:38:32.1"
   },
   {
-    "id": "AWS.Tools.BedrockAgentCoreControl",
-    "Owners": "aws-dotnet-sdk-team",
-    "Description": "The BedrockAgentCoreControl module of AWS Tools for PowerShell lets developers and administrators manage Amazon Bedrock AgentCore Control from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
-    "Score": 75,
-    "Published": "2026-11-27T20:34:38.067"
+    "id": "PersonaTitleNormalizer",
+    "Owners": "onegtmlab",
+    "Description": "Normalise messy job titles into a seniority level and a function with fixed lookup tables: VP, Sr Mgr, SDR and similar abbreviations expanded, offline and deterministic. For building persona lists in B2B outbound.",
+    "Score": 70,
+    "Published": "2026-11-28T13:38:23.623"
   },
   {
-    "id": "AWS.Tools.BedrockAgentCore",
-    "Owners": "aws-dotnet-sdk-team",
-    "Description": "The BedrockAgentCore module of AWS Tools for PowerShell lets developers and administrators manage Amazon Bedrock AgentCore from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
-    "Score": 75,
-    "Published": "2026-11-27T20:31:26.697"
+    "id": "SpfLookupCount",
+    "Owners": "onegtmlab",
+    "Description": "Count the DNS lookups an SPF record needs (limit 10, RFC 7208) offline, including nested includes you pass in. For email deliverability checks before a cold email launch.",
+    "Score": 70,
+    "Published": "2026-11-28T12:48:37.787"
   }
 ]
