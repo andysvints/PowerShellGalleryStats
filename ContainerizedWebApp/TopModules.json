@@ -1,72 +1,72 @@
 [
   {
-    "id": "TaffarelJr.Tally",
-    "Owners": "TaffarelJr",
-    "Description": "Tagged counters for PowerShell scripts: add to the count of each tag you choose, read every count as a name and a value to sort, total, show or hand to another process, or clear them.",
+    "id": "Celerium.Nova",
+    "Owners": "Celerium",
+    "Description": "Celerium.Nova is a standalone PowerShell module that works on Windows PowerShell 5.1 & PowerShell 7+. It turns any PowerShell object into a modern, offline friendly HTML report that other functions & scripts can use.",
     "Score": 75,
-    "Published": "2026-11-28T01:51:26.13"
-  },
-  {
-    "id": "TaffarelJr.FileText",
-    "Owners": "TaffarelJr",
-    "Description": "Reads and writes text files for scripts that rewrite text without disturbing it: the line ending a piece of text uses, the encoding a file is in from its byte order mark, a file's content, encoding and line ending together, decoded strictly so that invalid text is refused, text written back in the encoding and line ending the file already had, a token replaced in a file's content without disturbing either, and a token replaced across the contents and names under a folder.",
-    "Score": 75,
-    "Published": "2026-11-28T01:56:04.66"
+    "Published": "2026-11-29T01:19:58.293"
   },
   {
     "id": "MSCKite.Azure.Platform",
     "Owners": "MSc356Admin",
     "Description": "Lightweight automation for Azure platform engineering, developer enablement, and cloud operations.",
     "Score": 75,
-    "Published": "2026-11-28T13:42:29.85"
+    "Published": "2026-11-29T21:26:32.143"
   },
   {
-    "id": "EvergreenUI",
-    "Owners": "aaronparker",
-    "Description": "EvergreenUI and the Evergreen Workbench is WPF graphical frontend for the Evergreen PowerShell module. Provides a Windows-only GUI for Find-EvergreenApp, Get-EvergreenApp, Save-EvergreenApp, and Evergreen library management cmdlets. The Evergreen Workbench also supports packaging apps for Microsoft Intune and Nerdio Manager Shell Apps, and installing apps locally using Evergreen.",
+    "id": "AWS.Tools.BCMDashboards",
+    "Owners": "aws-dotnet-sdk-team",
+    "Description": "The BCMDashboards module of AWS Tools for PowerShell lets developers and administrators manage AWS Billing and Cost Management Dashboards from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
     "Score": 75,
-    "Published": "2026-11-28T21:23:47.627"
+    "Published": "2026-11-29T23:01:50.873"
   },
   {
-    "id": "XDRInternals",
-    "Owners": "FBader",
-    "Description": "The unofficial API cmdlet to interact with the Microsoft Defender XDR portal",
+    "id": "AWS.Tools.BCMRecommendedActions",
+    "Owners": "aws-dotnet-sdk-team",
+    "Description": "The BCMRecommendedActions module of AWS Tools for PowerShell lets developers and administrators manage AWS Billing And Cost Management Recommended Actions from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
     "Score": 75,
-    "Published": "2026-11-28T19:41:20.57"
+    "Published": "2026-11-29T23:02:49.217"
+  },
+  {
+    "id": "AWS.Tools.ARCRegionswitch",
+    "Owners": "aws-dotnet-sdk-team",
+    "Description": "The ARCRegionswitch module of AWS Tools for PowerShell lets developers and administrators manage ARC - Region switch from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
+    "Score": 75,
+    "Published": "2026-11-29T23:02:10.713"
+  },
+  {
+    "id": "AWS.Tools.BedrockAgentCoreControl",
+    "Owners": "aws-dotnet-sdk-team",
+    "Description": "The BedrockAgentCoreControl module of AWS Tools for PowerShell lets developers and administrators manage Amazon Bedrock AgentCore Control from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
+    "Score": 75,
+    "Published": "2026-11-29T23:00:16.623"
+  },
+  {
+    "id": "AWS.Tools.BedrockAgentCore",
+    "Owners": "aws-dotnet-sdk-team",
+    "Description": "The BedrockAgentCore module of AWS Tools for PowerShell lets developers and administrators manage Amazon Bedrock AgentCore from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
+    "Score": 75,
+    "Published": "2026-11-29T23:01:01.55"
+  },
+  {
+    "id": "AWS.Tools.AIOps",
+    "Owners": "aws-dotnet-sdk-team",
+    "Description": "The AIOps module of AWS Tools for PowerShell lets developers and administrators manage AWS AI Ops from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
+    "Score": 75,
+    "Published": "2026-11-29T23:02:50.553"
   },
   {
     "id": "BridgeWatcher",
     "Owners": "JCAP",
     "Description": "Παρακολούθηση κατάστασης γεφυρών Ισθμίας & Ποσειδωνίας, με υποστήριξη OCR και ειδοποιήσεις Pushover.",
     "Score": 75,
-    "Published": "2026-11-28T19:31:25.893"
+    "Published": "2026-11-29T19:56:33.56"
   },
   {
-    "id": "MergeTagCheck",
-    "Owners": "onegtmlab",
-    "Description": "Check a text template with {{ merge_tags }} against a CSV before you send: which tags have no column, how many rows leave a tag blank, and how many rows are ready. Offline.",
-    "Score": 70,
-    "Published": "2026-11-29T00:10:57.897"
-  },
-  {
-    "id": "TerritorySplit",
-    "Owners": "onegtmlab",
-    "Description": "Split an account list into balanced sales territories by account count or by a weight such as ARR, optionally keeping a region together, and measure how even the split is. Offline and deterministic.",
-    "Score": 70,
-    "Published": "2026-11-28T13:38:32.1"
-  },
-  {
-    "id": "PersonaTitleNormalizer",
-    "Owners": "onegtmlab",
-    "Description": "Normalise messy job titles into a seniority level and a function with fixed lookup tables: VP, Sr Mgr, SDR and similar abbreviations expanded, offline and deterministic. For building persona lists in B2B outbound.",
-    "Score": 70,
-    "Published": "2026-11-28T13:38:23.623"
-  },
-  {
-    "id": "SpfLookupCount",
-    "Owners": "onegtmlab",
-    "Description": "Count the DNS lookups an SPF record needs (limit 10, RFC 7208) offline, including nested includes you pass in. For email deliverability checks before a cold email launch.",
-    "Score": 70,
-    "Published": "2026-11-28T12:48:37.787"
+    "id": "AWS.Tools.BackupSearch",
+    "Owners": "aws-dotnet-sdk-team",
+    "Description": "The BackupSearch module of AWS Tools for PowerShell lets developers and administrators manage AWS Backup Search from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
+    "Score": 75,
+    "Published": "2026-11-29T23:02:11.337"
   }
 ]
