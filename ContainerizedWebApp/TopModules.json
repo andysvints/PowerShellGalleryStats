@@ -4,69 +4,69 @@
     "Owners": "jtracey93msft,jaredfholgate",
     "Description": "Cross-platform PowerShell CLI for Azure Verified Modules authors. Check and fix Terraform modules locally, then validate changes before opening a pull request. Includes formatting, linting, policy checks, and Terraform validation.",
     "Score": 90,
-    "Published": "2026-12-03T22:27:54.533"
+    "Published": "2026-12-04T15:23:30.27"
   },
   {
-    "id": "PowerCraft.Sites",
-    "Owners": "thecodekitchen",
-    "Description": "Markdown to static-website tool: a thin PowerShell shell over the PowerCraft.Sites.Core kernel. Builds a markdown content tree into a themed, file://-portable static site with deterministic output and machine-readable build reports.",
-    "Score": 75,
-    "Published": "2026-12-03T07:58:42.14"
+    "id": "Omnicit.PIM",
+    "Owners": "PhilipHaglund,OmnicitAB",
+    "Description": "Entra ID Privileged Identity Management (PIM) Self Activation Commands for Directory Roles, Azure Resources, and Entra ID Groups",
+    "Score": 85,
+    "Published": "2026-12-04T13:07:05.917"
   },
   {
-    "id": "adoscope",
-    "Owners": "FrancescoMarotta",
-    "Description": "Read-only audit of an Azure DevOps Services organization: security, governance, hygiene and cost findings.",
-    "Score": 70,
-    "Published": "2026-12-03T10:20:36.713"
+    "id": "KeepAChangelog",
+    "Owners": "sgcourage",
+    "Description": "PowerShell helpers for creating, validating, and releasing Keep a Changelog files.",
+    "Score": 80,
+    "Published": "2026-12-04T09:29:00.15"
   },
   {
-    "id": "PSSailpoint.DataAccessSecurity",
-    "Owners": "SailPoint",
-    "Description": "PSSailpoint.DataAccessSecurity - the PowerShell module for SailPoint Identity Security API - Data Access Security",
-    "Score": 70,
-    "Published": "2026-12-03T08:16:06.043"
-  },
-  {
-    "id": "PwSh.Fw.NodeJs",
+    "id": "PwSh.Fw.Web",
     "Owners": "cadegennes",
-    "Description": "A cross-platform PowerShell module for managing multiple Node.js installations. Install, switch between, and manage Node.js versions with ease across Windows, Linux, and macOS.",
-    "Score": 70,
-    "Published": "2026-12-03T16:29:21.603"
+    "Description": "PwSh.Fw.Web can manipulate objects on from the web. It can download, test URI, and more, manipulate query strings and more...",
+    "Score": 80,
+    "Published": "2026-12-04T09:55:00.077"
   },
   {
-    "id": "TcXaeMgmt",
-    "Owners": "RaHe",
-    "Description": "Cmdlets for Twincat ADS and device management for Powershell Core and Windows Powershell",
-    "Score": 70,
-    "Published": "2026-12-03T11:18:04.38"
+    "id": "PwSh.Fw.Iso",
+    "Owners": "cadegennes",
+    "Description": "PwSh.Fw.Iso is cross-platform module to create ISO files",
+    "Score": 80,
+    "Published": "2026-12-04T10:01:51.203"
   },
   {
-    "id": "PSCertificateEnrollment",
-    "Owners": "UweGradenegger",
-    "Description": "PowerShell Module for various PKI-related tasks.",
-    "Score": 70,
-    "Published": "2026-12-03T11:24:07.12"
+    "id": "XDRInternals",
+    "Owners": "FBader",
+    "Description": "The unofficial API cmdlet to interact with the Microsoft Defender XDR portal",
+    "Score": 75,
+    "Published": "2026-12-04T08:54:50.35"
   },
   {
-    "id": "RadioArchive",
-    "Owners": "RIKIKU",
-    "Description": "Manage a RadioArchive radio from PowerShell as one of its admins: sign in through its Authentik, and manage systems, talkgroups, units, groups and tags, call artwork and regions, attachments, recorders, retention and accounts, import and export the setup, see rejected calls, and save recordings, hidden talkgroups included.",
-    "Score": 65,
-    "Published": "2026-12-03T13:35:44.01"
+    "id": "AWS.Tools.BCMDashboards",
+    "Owners": "aws-dotnet-sdk-team",
+    "Description": "The BCMDashboards module of AWS Tools for PowerShell lets developers and administrators manage AWS Billing and Cost Management Dashboards from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
+    "Score": 75,
+    "Published": "2026-12-04T20:44:46.943"
   },
   {
-    "id": "IntuneHydrationKit",
-    "Owners": "jorgeasaurus",
-    "Description": "Hydrates Microsoft Intune tenants with best-practice baseline configurations including policies, compliance packs, enrollment profiles, dynamic groups, security baselines, and conditional access starter packs.",
-    "Score": 65,
-    "Published": "2026-12-03T22:35:00.15"
+    "id": "AWS.Tools.BCMRecommendedActions",
+    "Owners": "aws-dotnet-sdk-team",
+    "Description": "The BCMRecommendedActions module of AWS Tools for PowerShell lets developers and administrators manage AWS Billing And Cost Management Recommended Actions from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
+    "Score": 75,
+    "Published": "2026-12-04T20:44:28.27"
   },
   {
-    "id": "Fortytwo.Collections.Criteria",
-    "Owners": "fortytwo",
-    "Description": "Client for the Fortytwo Galaxy Collections Criteria API, which allows you to create and manage collection criteria for various applications and services.",
-    "Score": 60,
-    "Published": "2026-12-03T13:47:05.913"
+    "id": "AWS.Tools.ARCRegionswitch",
+    "Owners": "aws-dotnet-sdk-team",
+    "Description": "The ARCRegionswitch module of AWS Tools for PowerShell lets developers and administrators manage ARC - Region switch from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
+    "Score": 75,
+    "Published": "2026-12-04T20:46:37.463"
+  },
+  {
+    "id": "AWS.Tools.BedrockAgentCoreControl",
+    "Owners": "aws-dotnet-sdk-team",
+    "Description": "The BedrockAgentCoreControl module of AWS Tools for PowerShell lets developers and administrators manage Amazon Bedrock AgentCore Control from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
+    "Score": 75,
+    "Published": "2026-12-04T20:46:23.81"
   }
 ]
