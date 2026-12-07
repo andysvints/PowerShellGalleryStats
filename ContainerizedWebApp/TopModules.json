@@ -1,72 +1,72 @@
 [
   {
-    "id": "TextMate",
-    "Owners": "trackd",
-    "Description": "Managed TextMate syntax highlighting with built-in output and optional Spectre or XenoAtom rendering.",
-    "Score": 80,
-    "Published": "2026-12-05T22:42:24.907"
-  },
-  {
-    "id": "Wgpu",
-    "Owners": "MarkusMcNugen",
-    "Description": "GPU compute, rendering and shader tools for PowerShell through wgpu 30, compiled into the module with Direct3D 12, Vulkan, OpenGL and Metal. Get-WgpuAdapter lists every adapter with its features and limits, and Open-WgpuDevice opens one with all of them but wgpu's experimental features. Buffers and textures stay on the GPU between calls: New-WgpuBuffer takes an array of any numeric type, and Invoke-WgpuCompute runs a WGSL, GLSL or SPIR-V compute shader over arrays or buffers, binding them by position, by name or by group and binding as the shader declares them. Invoke-WgpuMap runs an expression over arrays and Measure-WgpuArray reduces them on the GPU. Textures load from and save to PNG, JPEG and other image files, and Invoke-WgpuRender draws offscreen into them. Test-WgpuShader, Get-WgpuShaderInfo and ConvertTo-WgpuShader validate, inspect and translate WGSL, GLSL and SPIR-V shaders into WGSL, SPIR-V, GLSL, HLSL and MSL with no GPU at all. Every cmdlet also has a Gpu name (Invoke-GpuCompute), and every object has methods for scripts that hold it. Bound directly to Rust with PoWerRuSt (pwrs), Rust bindings for writing PowerShell binary modules in the spirit of PyO3: the cmdlets are the library, not a wrapper over a command line. Windows x64 and Arm64, Linux x64 and Arm64 (glibc 2.35 and newer), and macOS arm64 and x64 in one module, on PowerShell 7.6 or later and, on Windows, Windows PowerShell 5.1. Source and issues at https://github.com/Variably-Constant/Wgpu; the binding framework at https://github.com/Variably-Constant/PWRS and https://crates.io/crates/PoWerRuSt.",
+    "id": "NovaModuleTools",
+    "Owners": "sgcourage",
+    "Description": "NovaModuleTools is an enterprise-focused build tool for PowerShell module development, with a strong emphasis on structure, maintainability, and build for automated CI/CD pipelines.",
     "Score": 75,
-    "Published": "2026-12-05T09:26:18.31"
-  },
-  {
-    "id": "Zstd",
-    "Owners": "MarkusMcNugen",
-    "Description": "Zstandard (zstd) compression for PowerShell. Windows PowerShell 5.1 and PowerShell 7.6 have no zstd of their own, and .NET adds it only in .NET 11. Compress-Zstd, Expand-Zstd and New-ZstdDictionary run libzstd 1.5.7, the reference implementation, compiled into the module: files and piped bytes, levels 1 to 22, up to 256 worker threads, trained dictionaries, a checksum in every frame, and -MaxMemory to cap what a command commits. Bound directly to Rust with PoWerRuSt (pwrs), Rust bindings for writing PowerShell binary modules in the spirit of PyO3: the cmdlets are the library, not a wrapper over a command line. Windows x64 and Arm64, PowerShell 7.4+ and Windows PowerShell 5.1, no Visual C++ Redistributable needed. Source and issues at https://github.com/Variably-Constant/Zstd; the binding framework at https://github.com/Variably-Constant/PWRS and https://crates.io/crates/PoWerRuSt.",
-    "Score": 75,
-    "Published": "2026-12-05T09:25:12.693"
-  },
-  {
-    "id": "SecureFetch",
-    "Owners": "MarkusMcNugen",
-    "Description": "Post-quantum HTTPS for PowerShell: TLS 1.3 with the X25519MLKEM768 hybrid key exchange, from rustls inside the module. On Windows, neither PowerShell nor .NET offers it by default: both get TLS from SChannel, whose ML-KEM support is Insider Preview only and off by default, so Invoke-WebRequest negotiates classical X25519. Invoke-SecureFetch reports each handshake's protocol, key exchange and cipher suite, refuses with -RequirePostQuantum any server that cannot agree X25519MLKEM768, and handles methods, headers and bodies, https-only redirects, downloads to a file, HTTP proxies, and gzip, deflate, br and zstd bodies. Bound directly to Rust with PoWerRuSt (pwrs), Rust bindings for writing PowerShell binary modules in the spirit of PyO3: the cmdlet is the library, not a wrapper over a command line. Windows x64, Linux x64 (glibc 2.28+), macOS arm64 and FreeBSD x64, PowerShell 7.4+ and, on Windows, Windows PowerShell 5.1. Source and issues at https://github.com/Variably-Constant/SecureFetch; the binding framework at https://github.com/Variably-Constant/PWRS and https://crates.io/crates/PoWerRuSt.",
-    "Score": 75,
-    "Published": "2026-12-05T09:25:22.413"
-  },
-  {
-    "id": "SubEtha",
-    "Owners": "MarkusMcNugen",
-    "Description": "Shared memory between processes, as PowerShell cmdlets and objects. Rings, queues, channels, locks, atomics, counters and shared collections that several processes on one machine read and write at the same time, each backed by a memory-mapped file that outlives the session that made it. A New- cmdlet makes one and an Open- cmdlet attaches to one another process has already made; the object either one returns carries the operations as methods, and Send-SubEthaItem and Receive-SubEthaItem move items through the pipeline. Bytes cross as byte[] pinned in place rather than copied, and a lock or a hold comes back as an object that releases on Release(), Dispose() or collection. Every cmdlet answers to a shorter name with the SE prefix. Bound directly to Rust with PoWerRuSt (pwrs), Rust bindings for writing PowerShell binary modules in the spirit of PyO3: the cmdlets are the library, not a wrapper over a command line. Windows x64, Linux x64, macOS arm64 and FreeBSD x64 in one module, on PowerShell 7 and Windows PowerShell 5.1. Source and issues at https://github.com/Variably-Constant/SubEtha; the binding framework at https://github.com/Variably-Constant/PWRS and https://crates.io/crates/PoWerRuSt.",
-    "Score": 75,
-    "Published": "2026-12-05T09:25:28.33"
+    "Published": "2026-12-06T14:01:24.58"
   },
   {
     "id": "XDRInternals",
     "Owners": "FBader",
     "Description": "The unofficial API cmdlet to interact with the Microsoft Defender XDR portal",
     "Score": 75,
-    "Published": "2026-12-05T03:23:55.79"
+    "Published": "2026-12-06T23:03:31.007"
   },
   {
-    "id": "Restore-FirewallRules",
-    "Owners": "Coinetic-AI-Security",
-    "Description": "Uses the built-in \"netsh advfirewall import\", the same as \"Import Policy...\" in the Windows Firewall console.\n\nIMPORTANT: an import REPLACES all local firewall rules and profile settings with those in the file. Rules that\nare not in the file are gone afterwards. Rules from Group Policy are not affected.\n\nBefore importing, the script saves the current state with Backup-FirewallRules.ps1 logic (netsh export) next\nto the file you restore, so you can go back. It asks for confirmation unless you add -Confirm:$false.\n\nRun it as administrator. Do not run it over a remote session whose connection depends on a rule that the\nbackup does not contain.\n\n",
+    "id": "CompleterActions",
+    "Owners": "tstager1428",
+    "Description": "CompleterActions is a PowerShell module for registering, discovering, querying, and removing PowerShell argument completers in a consistent way.\nIt wraps Register-ArgumentCompleter with module-managed registration tracking, while also discovering completers that were registered directly in the current PowerShell runtime.",
     "Score": 70,
-    "Published": "2026-12-05T18:23:06.13"
+    "Published": "2026-12-06T02:56:00.34"
   },
   {
-    "id": "Backup-FirewallRules",
-    "Owners": "Coinetic-AI-Security",
-    "Description": "Uses the built-in \"netsh advfirewall export\", the same backup as \"Export Policy...\" in the Windows Firewall\nconsole. The .wfw file holds all rules and the profile settings and can be restored with\nRestore-FirewallRules.ps1 (or \"Import Policy...\" in the console).\n\nThe .wfw file is binary. A CSV of the rules is written next to it, so you can see what the backup contains.\n\nRun it as administrator. The firewall itself is not changed.\n\n",
+    "id": "RelaxedIT.EnergySaver",
+    "Owners": "josy1024",
+    "Description": "relaxed IT EnergySaver",
     "Score": 70,
-    "Published": "2026-12-05T18:22:53.87"
+    "Published": "2026-12-06T23:22:50.22"
   },
   {
-    "id": "fullscreen",
-    "Owners": "trackd",
-    "Description": "fullscreen terminal apps, visual TUI designer and custom PowerShell TUIs.",
-    "Score": 70,
-    "Published": "2026-12-05T22:45:50.433"
+    "id": "BookStackPS",
+    "Owners": "jlean92",
+    "Description": "PowerShell module for managing and automating BookStack documentation through its REST API.",
+    "Score": 65,
+    "Published": "2026-12-07T00:20:01.757"
   },
   {
-    "id": "PWRSWriteColorEX",
-    "Owners": "MarkusMcNugen",
-    "Description": "Colored and styled console output for PowerShell: TrueColor, ANSI 256 and 16 colors, gradients, markup, highlighting, links, text styles, style profiles, padding and wrapping that count wide characters, and logging to a file. The commands, parameters, aliases and output of PSWriteColorEX (https://github.com/MarkusMcNugen/PSWriteColorEX), so a script written for it runs unchanged. Bound directly to Rust with PoWerRuSt (pwrs), Rust bindings for writing PowerShell binary modules in the spirit of PyO3: the cmdlets are the library, not a wrapper over a command line. Windows x64 and arm64, Linux x64 and arm64 (glibc 2.35 and newer), macOS arm64 and x64, and FreeBSD x64 in one module, on PowerShell 7.4 or later and, on Windows, Windows PowerShell 5.1. Source and issues at https://github.com/Variably-Constant/PWRSWriteColorEX; the binding framework at https://github.com/Variably-Constant/PWRS and https://crates.io/crates/PoWerRuSt.",
-    "Score": 70,
-    "Published": "2026-12-05T09:25:17.91"
+    "id": "RadioArchive",
+    "Owners": "RIKIKU",
+    "Description": "Manage a RadioArchive radio from PowerShell as one of its admins: sign in through its Authentik, and manage systems, talkgroups, units, groups and tags, call artwork and regions, attachments, recorders, retention and accounts, import and export the setup, see rejected calls, and save recordings, hidden talkgroups included.",
+    "Score": 65,
+    "Published": "2026-12-06T23:00:41.127"
+  },
+  {
+    "id": "LibTmux.Workspace",
+    "Owners": "git-pull",
+    "Description": "Workspace declarations and automation over LibTmux.",
+    "Score": 65,
+    "Published": "2026-12-06T06:07:04.673"
+  },
+  {
+    "id": "LibTmux",
+    "Owners": "git-pull",
+    "Description": "Native PowerShell automation over the LibTmux .NET core.",
+    "Score": 65,
+    "Published": "2026-12-06T05:38:21.61"
+  },
+  {
+    "id": "OZOTaskScheduler",
+    "Owners": "alievertz",
+    "Description": "Provides functions for managing Windows Task Scheduler tasks.",
+    "Score": 65,
+    "Published": "2026-12-06T04:40:00.477"
+  },
+  {
+    "id": "PsBuildTasks",
+    "Owners": "abbgrade",
+    "Description": "Manage PsBuildTasks",
+    "Score": 65,
+    "Published": "2026-12-06T10:17:30.16"
   }
 ]
