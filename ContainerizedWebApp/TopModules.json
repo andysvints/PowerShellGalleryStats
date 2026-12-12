@@ -1,72 +1,72 @@
 [
   {
-    "id": "ReverseDSC",
-    "Owners": "NikCharleboisPFE,FabienTschanz",
-    "Description": "This DSC module is used to extract the DSC Configuration of existing environments.",
-    "Score": 95,
-    "Published": "2026-12-10T17:24:33.097"
-  },
-  {
-    "id": "DSCParser",
-    "Owners": "NikCharleboisPFE,YorickKuijs,FabienTschanz",
-    "Description": "This module allows for the parsing of a DSC Configuration script into PSObject for analysis",
-    "Score": 85,
-    "Published": "2026-12-10T17:25:20.687"
-  },
-  {
     "id": "Bylaw",
     "Owners": "markwragg",
     "Description": "A Pester-style PowerShell DSL that compiles desired-state policy descriptions to Azure Policy definition JSON (EPAC-compatible).",
     "Score": 75,
-    "Published": "2026-12-10T13:19:57.49"
+    "Published": "2026-12-11T12:28:54.177"
   },
   {
-    "id": "AWS.Tools.BCMDashboards",
-    "Owners": "aws-dotnet-sdk-team",
-    "Description": "The BCMDashboards module of AWS Tools for PowerShell lets developers and administrators manage AWS Billing and Cost Management Dashboards from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
+    "id": "PSSnow",
+    "Owners": "Tompiechota",
+    "Description": "Powershell module to interact with the ServiceNow REST API",
     "Score": 75,
-    "Published": "2026-12-10T20:39:24.98"
+    "Published": "2026-12-11T23:43:48.537"
   },
   {
-    "id": "AWS.Tools.BCMRecommendedActions",
-    "Owners": "aws-dotnet-sdk-team",
-    "Description": "The BCMRecommendedActions module of AWS Tools for PowerShell lets developers and administrators manage AWS Billing And Cost Management Recommended Actions from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
+    "id": "Microsoft.Online.SharePoint.PowerShell",
+    "Owners": "MicrosoftSharePoint",
+    "Description": "Microsoft SharePoint Online Services Module for Windows PowerShell",
     "Score": 75,
-    "Published": "2026-12-10T20:38:26.12"
+    "Published": "2026-12-11T23:21:38.377"
   },
   {
-    "id": "AWS.Tools.ARCRegionswitch",
-    "Owners": "aws-dotnet-sdk-team",
-    "Description": "The ARCRegionswitch module of AWS Tools for PowerShell lets developers and administrators manage ARC - Region switch from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
-    "Score": 75,
-    "Published": "2026-12-10T20:38:37.917"
+    "id": "Get-EndOfSupportReport",
+    "Owners": "Powerscripting",
+    "Description": "Das Skript fragt pro Rechner per WinRM ab:\n  - Windows-Version und -Edition (Build, EditionID, Server oder Client)\n  - .NET Framework 4.x (Release-Wert in der Registry). 4.6.2 endet am 12.01.2027.\n  - Exchange Server (Build aus ExSetup.exe). 2016 und 2019 sind seit dem 14.10.2025 ohne Support.\n  - SQL-Server-Instanzen (Version aus der Registry)\nund vergleicht mit den Enddaten aus dem Microsoft-Lifecycle. Für Windows Server 2016 (Ende 12.01.2027)\nweist es auf Extended Security Updates über Azure Arc hin.\n\nStatus je Zeile:\n  KRITISCH  Support beendet\n  WARNUNG   Ende innerhalb von -WarnDays Tagen (Standard 180)\n  INFO      Ende innerhalb eines Jahres oder Version nicht in der Tabelle\n  OK        Ende in mehr als einem Jahr oder fortlaufend unterstützt (Exchange SE)\n\nWindows-11-Versionen ab 25H2 stehen noch nicht in der Tabelle und erscheinen als INFO.\n\n",
+    "Score": 70,
+    "Published": "2026-12-11T21:26:49.743"
   },
   {
-    "id": "AWS.Tools.BedrockAgentCoreControl",
-    "Owners": "aws-dotnet-sdk-team",
-    "Description": "The BedrockAgentCoreControl module of AWS Tools for PowerShell lets developers and administrators manage Amazon Bedrock AgentCore Control from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
-    "Score": 75,
-    "Published": "2026-12-10T20:38:46.257"
+    "id": "IntuneOperator",
+    "Owners": "fhjorslev",
+    "Description": "A PowerShell module for managing and enhancing Microsoft Intune.",
+    "Score": 70,
+    "Published": "2026-12-11T22:18:19.83"
   },
   {
-    "id": "AWS.Tools.BedrockAgentCore",
-    "Owners": "aws-dotnet-sdk-team",
-    "Description": "The BedrockAgentCore module of AWS Tools for PowerShell lets developers and administrators manage Amazon Bedrock AgentCore from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
-    "Score": 75,
-    "Published": "2026-12-10T20:39:44.753"
+    "id": "RelaxedIT.EnergySaver",
+    "Owners": "josy1024",
+    "Description": "relaxed IT EnergySaver",
+    "Score": 70,
+    "Published": "2026-12-12T00:05:23.03"
   },
   {
-    "id": "AWS.Tools.AIOps",
-    "Owners": "aws-dotnet-sdk-team",
-    "Description": "The AIOps module of AWS Tools for PowerShell lets developers and administrators manage AWS AI Ops from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
-    "Score": 75,
-    "Published": "2026-12-10T20:38:14.18"
+    "id": "Get-AFStaleReport",
+    "Owners": "adminforge",
+    "Description": "Reports accounts whose last logon is older than -DaysInactive (default 90), and\naccounts that have never logged on and were created more than -DaysInactive days ago.\nNew accounts that simply have not been used yet are not reported.\n\nThis script only reads Active Directory. It changes nothing.\n\nResults are saved as a CSV (for Excel) and an HTML report you can open in any\nbrowser and hand to a manager or auditor.\n\nAlways left out:\n  - critical system objects (built-in Administrator, Guest, krbtgt, domain controllers)\n  - trust accounts and domain controller computer accounts\n  - disabled accounts, unless you add -IncludeDisabled\n\nThe last logon comes from lastLogonTimestamp, which every domain controller shares\nbut which is only updated when the stored value is older than about 9 to 14 days\n(msDS-LogonTimeSyncInterval, default 14). So it can be up to 14 days behind. With a\n60 or 90 day threshold that is fine for finding cleanup candidates, but check more\nthan one signal before you disable anything.\n\nThis is the free report from AdminForge Labs. The full AD Stale Account Cleanup kit\nadds exact per-DC last logon, exclusion lists, safe disable with backup, one-command\nrestore, and retention-based deletion.\nMore tools: https://adminforgelabs.gumroad.com\n\n",
+    "Score": 65,
+    "Published": "2026-12-11T21:28:02.027"
   },
   {
-    "id": "AWS.Tools.BackupSearch",
-    "Owners": "aws-dotnet-sdk-team",
-    "Description": "The BackupSearch module of AWS Tools for PowerShell lets developers and administrators manage AWS Backup Search from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
-    "Score": 75,
-    "Published": "2026-12-10T20:36:30.73"
+    "id": "RadioArchive",
+    "Owners": "RIKIKU",
+    "Description": "Manage a RadioArchive radio from PowerShell as one of its admins: sign in through its Authentik, and manage systems, talkgroups, units, groups and tags, call artwork and regions, attachments, recorders, retention and accounts, import and export the setup, see rejected calls, and save recordings, hidden talkgroups included.",
+    "Score": 65,
+    "Published": "2026-12-11T13:36:34.17"
+  },
+  {
+    "id": "RunnerFleet",
+    "Owners": "zippy1981",
+    "Description": "Start, scale, drain and test self-hosted GitHub Actions runners in Windows containers under docker compose, with a free disk space guard.",
+    "Score": 60,
+    "Published": "2026-12-11T21:34:09.783"
+  },
+  {
+    "id": "Test-IisSecurity",
+    "Owners": "Powerscripting",
+    "Description": "Pro Server prüft das Skript:\n  - Windows-Patchstand gegen das Dezember-Update 2026 (Build/UBR). Das Update schließt die HTTP.sys-Lücke\n    CVE-2026-145705 (iis2bleed).\n  - .NET-Framework-Patchstand: ob das Dezember-Update gegen CVE-2026-142748 (NemesIIS) installiert ist.\n    Gesucht wird die KB-Nummer passend zu Windows- und .NET-Version in Get-HotFix und unter\n    HKLM\\SOFTWARE\\WOW6432Node\\Microsoft\\Updates.\n  - HTTP/2 und HTTP/3 in HTTP.sys. Sind EnableHttp2Tls, EnableHttp2Cleartext und EnableHttp3 auf 0, ist der\n    Workaround gegen iis2bleed aktiv.\n  - Alle web.config-Dateien unter den Pfaden der IIS-Sites und -Anwendungen:\n      targetFramework unter 4.6.2 oder fehlend und UseLegacyPathHandling=true (Voraussetzung für NemesIIS),\n      fest eingetragener machineKey (bei iis2bleed auslesbar, nach einem Angriff zu tauschen).\n  - Mit -ScanLogs die IIS-Logs der letzten Tage nach den bekannten Mustern:\n      NemesIIS: drei oder mehr Punkte hintereinander im Pfad, Unicode-Anführungszeichen und -Zeilentrenner\n      (%e2%80%9c, %u201c, %uff02, %e2%80%a8, %u2028), \"Shared Sub New\", Cookieless-Token zusammen mit \"..\".\n      iis2bleed: 404 auf einen 8.3-Kurznamen (~1) und danach 206 an denselben Client.\n\n-Fix DisableHttp2 setzt auf Servern ohne Dezember-Update EnableHttp2Tls, EnableHttp2Cleartext und\nEnableHttp3 auf 0. Wirksam wird das nach einem Neustart, den das Skript nicht selbst auslöst. Danach fallen\nClients auf HTTP/1.1 zurück, gRPC und andere Funktionen, die HTTP/2 brauchen, funktionieren nicht mehr.\nDer Workaround ersetzt das Update nicht.\n\nDie Update-Tabelle steckt im Skript. Ist sie älter als 45 Tage, weist das Skript darauf hin, weil es\nneuere Updates nicht kennt. Aktualisieren: Update-Script Test-IisSecurity.\n\n",
+    "Score": 60,
+    "Published": "2026-12-11T21:28:01.237"
   }
 ]
