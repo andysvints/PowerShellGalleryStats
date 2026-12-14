@@ -1,72 +1,72 @@
 [
   {
-    "id": "Evergreen",
-    "Owners": "aaronparker",
-    "Description": "Create evergreen Windows image builds with the latest versions of applications. Evergreen is a PowerShell module that retrieves the latest version numbers and download URLs for various software products directly from the vendor source.",
-    "Score": 85,
-    "Published": "2026-12-12T23:58:01.727"
-  },
-  {
     "id": "Celerium",
     "Owners": "Celerium",
     "Description": "Celerium PowerShell - Installs & imports every Celerium PowerShell wrapper (AutoTask, Auvik, DattoBCDR, DattoEDR, DattoRMM, GitHub, Inky, ITGlue, KQM, MyITProcess, RocketCyber, SentinelOne, & vPenTest) so that every function of every wrapper is available after a single import. Supports Windows PowerShell 5.1 and PowerShell 7+ on Windows, Linux, & macOS",
     "Score": 80,
-    "Published": "2026-12-12T09:50:33.513"
-  },
-  {
-    "id": "AzCostTools",
-    "Owners": "markwragg",
-    "Description": "A PowerShell module for cmdlets related to retrieving and analysing Azure costs",
-    "Score": 80,
-    "Published": "2026-12-12T12:00:51.08"
+    "Published": "2026-12-13T21:53:13.453"
   },
   {
     "id": "Bylaw",
     "Owners": "markwragg",
     "Description": "A Pester-style PowerShell DSL that compiles desired-state policy descriptions to Azure Policy definition JSON (EPAC-compatible).",
     "Score": 75,
-    "Published": "2026-12-12T16:21:38.563"
+    "Published": "2026-12-13T20:21:57.263"
   },
   {
-    "id": "AzureCAF",
-    "Owners": "markwragg",
-    "Description": "A PowerShell module for generating Azure Resource names per the Cloud Adoption Framework naming recommendations",
+    "id": "Celerium.Nova",
+    "Owners": "Celerium",
+    "Description": "Celerium.Nova is a standalone PowerShell module that works on Windows PowerShell 5.1 & PowerShell 7+. It turns any PowerShell object into a modern, offline friendly HTML report that other functions & scripts can use.",
     "Score": 75,
-    "Published": "2026-12-12T12:01:45.343"
+    "Published": "2026-12-13T17:24:58.257"
   },
   {
-    "id": "BridgeWatcher",
-    "Owners": "JCAP",
-    "Description": "Παρακολούθηση κατάστασης γεφυρών Ισθμίας & Ποσειδωνίας, με υποστήριξη OCR και ειδοποιήσεις Pushover.",
+    "id": "AtlassianPS.Standards",
+    "Owners": "lipkau",
+    "Description": "Shared analyzer settings and standards utilities for AtlassianPS modules.",
     "Score": 75,
-    "Published": "2026-12-12T18:40:14.357"
+    "Published": "2026-12-13T15:44:22.243"
   },
   {
     "id": "adoscope",
     "Owners": "FrancescoMarotta",
     "Description": "Read-only audit of an Azure DevOps Services organization: security, governance, hygiene and cost findings.",
     "Score": 70,
-    "Published": "2026-12-13T00:20:46.697"
+    "Published": "2026-12-13T22:24:55.11"
   },
   {
-    "id": "IntuneOperator",
-    "Owners": "fhjorslev",
-    "Description": "A PowerShell module for managing and enhancing Microsoft Intune.",
+    "id": "ozo-windows-support-doctor",
+    "Owners": "alievertz",
+    "Description": "The ozo-windows-support-doctor script runs a series of routine Windows maintenance tasks on the local computer, and restarts the computer when you use the Reboot parameter. In order, it checks free disk space, repairs the Windows component store (DISM RestoreHealth), repairs system files (SFC), flushes the DNS cache, disables and re-enables each active physical network adapter, refreshes Group Policy on domain-joined computers, installs pending Windows updates, and checks whether a restart is pending. A task that fails doesn't stop the tasks after it.\n",
     "Score": 70,
-    "Published": "2026-12-12T18:58:00.147"
+    "Published": "2026-12-13T16:40:47.88"
   },
   {
-    "id": "PiHoleShell",
-    "Owners": "piholeshell",
-    "Description": "A module to interact with the v6 version of PiHole API",
+    "id": "ozo-ad-windows-enable-bitlocker",
+    "Owners": "alievertz",
+    "Description": "The ozo-ad-windows-enable-bitlocker script enables BitLocker on all local fixed volumes once it has checked the BitLocker prerequisites: the named GPO is applied, UEFI Secure Boot is on, and the TPM is ready. Each volume's recovery password is backed up to Active Directory before the script adds other protectors or starts encryption, and every recovery password is backed up again on every run.\n\nThe operating system volume gets a TPM protector and a recovery password; any TPM-type protector (TPM; TPM and PIN; TPM and startup key; TPM, PIN and startup key) is accepted. Data volumes get a recovery password and automatic unlocking, and are processed only once the operating system volume is fully encrypted. Missing protectors are added to an encrypted volume in place: the script never decrypts a volume and never suspends BitLocker. A volume whose BitLocker protection is suspended is left alone with a warning. A volume that is encrypted with a clear key and is missing its protectors (Windows device encryption waiting for activation, or an activation that stopped part way) is activated; for the operating system volume, missing means no TPM-type protector, and for a data volume, no recovery password. Paused encryption is resumed. A volume that is decrypting, is locked, or is in an unknown state is reported as a failure.\n\nStarting encryption of the operating system volume needs a restart, for the BitLocker hardware test. The script restarts the computer only when that restart is needed and the Restart parameter is given; otherwise it exits with 3010. If the hardware test failed, the script reports a failure (exit code 1), changes nothing and doesn't restart the computer for it. Windows removes every key protector when the test fails and clears the failed status at the next restart, so when the script starts the test it records the volume and the time (UTC) under HKLM:\\SOFTWARE\\OneZeroOne\\OZO-AD-Windows-Enable-BitLocker. A later run that finds the operating system volume still unencrypted, with no key protectors, treats the test as failed. The record is removed once encryption is under way or complete. To try again after fixing the cause, use the RetryHardwareTest parameter.\n\nThe script uses no BitLocker module commands: it reads and changes volumes through the Win32_EncryptableVolume WMI class, so no recovery password ever passes through PowerShell, where module logging would record it.\n",
     "Score": 70,
-    "Published": "2026-12-12T20:16:32.057"
+    "Published": "2026-12-13T18:13:59.1"
   },
   {
-    "id": "dbatools",
-    "Owners": "chrissylemaire,FWN,SQLDBAWithABeard,wsmelton,jpomfret",
-    "Description": "The community module that enables SQL Server Pros to automate database development and server administration",
+    "id": "ozo-ad-active-users-report",
+    "Owners": "alievertz",
+    "Description": "The ozo-ad-active-users-report script gets every enabled user in the current domain and writes one row for each to a new Excel (.xlsx) workbook in the OutDir folder. The columns are Surname, GivenName, SamAccountName, PasswordLastSet, Days Since Password Last Set, Password Expiration Date, Title, Office and Department. The file name is the current local date and time (yyyyMMddHHmmss), a hyphen, the domain name and -OZO-AD-Active-Users-Report.xlsx.\n\nBefore it writes anything, the script checks that it can read the domain and that OutDir is an existing file system folder that it can create files in. If a check fails, the users can't be read, a file, folder or link already exists at the report path, or the workbook can't be written, the script logs an error and exits with code 1. When the domain has no enabled users, it logs a warning, writes no workbook and exits with code 0.\n",
     "Score": 70,
-    "Published": "2026-12-12T18:04:27.353"
+    "Published": "2026-12-13T20:50:07.323"
+  },
+  {
+    "id": "ozo-ad-windows-enumerate-directory-users",
+    "Owners": "alievertz",
+    "Description": "The ozo-ad-windows-enumerate-directory-users script summarises each item directly under Path (typically the top-level folders of a file share) with Get-OZODirectorySummary, resolves the domain security identifiers (SIDs) in its access rules to Active Directory users and groups, expands each group's members recursively, and writes an Excel workbook to OutDir.\n\nThe workbook has the worksheets Item Detail (one row for each item, with its last write time, total size, whether it has long or problem paths, and any messages), Users and Groups, and, only when there is something to list, Invalid Objects (SIDs that can't be resolved in the domain, SIDs whose lookup failed, and objects of classes other than user and group), Long Paths and Problem Paths. Only domain SIDs (S-1-5-21-...) are resolved; built-in and well-known identities such as Everyone and BUILTIN\\Users are left out.\n\nThe script exits with code 1 if OutDir isn't an existing, writable folder, Path doesn't exist or can't be listed, the workbook can't be written, or an unexpected error stops it. A SID that can't be resolved, or a group whose members can't be read, is reported in the workbook and isn't a failure. When Path holds no items, the script logs a warning, writes no workbook and exits with code 0.\n",
+    "Score": 70,
+    "Published": "2026-12-13T20:50:54.263"
+  },
+  {
+    "id": "ozo-windows-event-log-provider-setup",
+    "Owners": "alievertz",
+    "Description": "The ozo-windows-event-log-provider-setup script installs the \"One Zero One\" Windows event log provider, which the OZOLogger module and other One Zero One scripts write to. It writes a message DLL and an instrumentation manifest, both embedded in the script, to the One Zero One\\OZO-Windows-Event-Log-Provider folder in Program Files, registers them with wevtutil, and enables the One Zero One/Operational log with a maximum size of at least 20 MB. It then makes sure that version 1.2.1 of the OZOLogger module is installed for all users; when it isn't, the script downloads it from the PowerShell Gallery and checks its signatures before installing it. PowerShellGet needs the NuGet package provider for that download, so the script installs the provider for all users when it's missing. PowerShell downloads the provider from Microsoft over HTTPS, as it does the first time Install-Module is used on a computer; unlike OZOLogger, the provider's signature and hash aren't checked.\n\nThe script can run again at any time. When the installed files differ from the ones in the script, it updates them, and keeps a larger log size that an administrator set. When they're current, it changes nothing, except to enable the log if it was disabled, to grow it to 20 MB if it's smaller, and to delete old copies of the files that an earlier update couldn't delete.\n\nWith the Remove parameter, the script unregisters the provider and deletes its files instead. It leaves the log's events and the OZOLogger module in place.\n\nThe script runs only in an elevated Windows PowerShell 5.1 session; PowerShell 7 refuses to run it. Started from 32-bit Windows PowerShell on 64-bit Windows, it runs itself again in 64-bit Windows PowerShell and exits with that run's exit code.\n",
+    "Score": 70,
+    "Published": "2026-12-13T02:59:37.977"
   }
 ]
