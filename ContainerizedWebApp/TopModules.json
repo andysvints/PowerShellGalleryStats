@@ -1,72 +1,72 @@
 [
   {
-    "id": "Avm.Authoring",
-    "Owners": "jtracey93msft,jaredfholgate",
-    "Description": "Cross-platform PowerShell CLI for Azure Verified Modules authors. Check and fix Terraform modules locally, then validate changes before opening a pull request. Includes formatting, linting, policy checks, and Terraform validation.",
-    "Score": 90,
-    "Published": "2026-12-18T10:26:16.32"
-  },
-  {
-    "id": "OfficeScrubC2R",
-    "Owners": "dreadytofat",
-    "Description": "Hardened v3 binary Office Click-to-Run cleanup module. The module exposes binary PowerShell cmdlets for Office product detection, C2R state preflight, scrub planning, and guarded destructive cleanup with structured operation results.",
-    "Score": 90,
-    "Published": "2026-12-18T09:30:13.783"
-  },
-  {
-    "id": "Celerium",
-    "Owners": "Celerium",
-    "Description": "Celerium PowerShell - Installs & imports every Celerium PowerShell wrapper (AutoTask, Auvik, DattoBCDR, DattoEDR, DattoRMM, GitHub, Inky, ITGlue, KQM, MyITProcess, RocketCyber, SentinelOne, & vPenTest) so that every function of every wrapper is available after a single import. Supports Windows PowerShell 5.1 and PowerShell 7+ on Windows, Linux, & macOS",
+    "id": "MSGraphRestAPI",
+    "Owners": "andyval",
+    "Description": "Common Microsoft Graph commands (Entra users, groups, devices, Intune and Autopilot devices) built on plain REST calls through MSGraphRequest, without the Microsoft.Graph SDK.",
     "Score": 80,
-    "Published": "2026-12-18T05:38:23.507"
+    "Published": "2026-12-19T04:03:35.653"
   },
   {
     "id": "Watch",
     "Owners": "markwragg",
     "Description": "A watch-command cmdlet for running a scriptblock until there is change.",
     "Score": 80,
-    "Published": "2026-12-18T23:28:45.56"
+    "Published": "2026-12-19T11:03:32.223"
   },
   {
-    "id": "EmpowSec",
-    "Owners": "empowsec",
-    "Description": "Cmdlets for the EmpowSec Partner API and Company API: manage client companies, seats and users, import users in bulk, pull training, phishing, risk score and mail-security governance reports, manage SIEM connectors and download evidence exports. For IT administrators and MSPs. Works on Windows PowerShell 5.1 and PowerShell 7 on Windows, Linux and macOS.",
+    "id": "Office365-Scoutnet-synk",
+    "Owners": "karl_t_scouterna,karl_t_lascout",
+    "Description": "Funktioner för att synkronisera Scoutnet med Microsoft 365.\n\nFör mer information, se dokumentationen: https://github.com/Scouterna/Office365-Scoutnet-synk/wiki\n\nUppgradering från tidigare versioner: https://github.com/Scouterna/Office365-Scoutnet-synk/wiki/Ny-version",
+    "Score": 80,
+    "Published": "2026-12-19T18:58:51.787"
+  },
+  {
+    "id": "AsBuiltReport.Microsoft.HyperV",
+    "Owners": "tpcarman",
+    "Description": "A PowerShell module to generate an as built report on the configuration of Microsoft Hyper-V hosts and failover clusters.",
     "Score": 75,
-    "Published": "2026-12-18T17:35:01.97"
+    "Published": "2026-12-19T09:28:45.073"
   },
   {
-    "id": "AzureCAF",
+    "id": "Bylaw",
     "Owners": "markwragg",
-    "Description": "A PowerShell module for generating Azure Resource names per the Cloud Adoption Framework naming recommendations",
+    "Description": "A Pester-style PowerShell DSL that compiles desired-state policy descriptions to Azure Policy definition JSON (EPAC-compatible).",
     "Score": 75,
-    "Published": "2026-12-18T12:04:12.33"
+    "Published": "2026-12-19T15:29:22.203"
   },
   {
-    "id": "PwrSvg",
-    "Owners": "Deshi-Works",
-    "Description": "PowerShell module for rendering SVG files to raw image buffers using SkiaSharp, optimized for terminal and pipeline integration.",
+    "id": "TaffarelJr.Tally",
+    "Owners": "TaffarelJr",
+    "Description": "Tagged counters for PowerShell scripts: add to the count of each tag you choose, read every count as a name and a value to sort, total, show or hand to another process, or clear them.",
     "Score": 75,
-    "Published": "2026-12-18T06:06:02.25"
+    "Published": "2026-12-19T21:52:37.96"
   },
   {
-    "id": "AWS.Tools.BCMDashboards",
-    "Owners": "aws-dotnet-sdk-team",
-    "Description": "The BCMDashboards module of AWS Tools for PowerShell lets developers and administrators manage AWS Billing and Cost Management Dashboards from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
+    "id": "TaffarelJr.FileText",
+    "Owners": "TaffarelJr",
+    "Description": "Reads a text file with its encoding and line ending, and writes text back in the encoding the file already had. Replaces a token in one file, or in the contents and names under a folder.",
     "Score": 75,
-    "Published": "2026-12-18T20:33:17.427"
+    "Published": "2026-12-19T21:51:05.49"
   },
   {
-    "id": "AWS.Tools.BCMRecommendedActions",
-    "Owners": "aws-dotnet-sdk-team",
-    "Description": "The BCMRecommendedActions module of AWS Tools for PowerShell lets developers and administrators manage AWS Billing And Cost Management Recommended Actions from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
+    "id": "TaffarelJr.ConsoleOutput",
+    "Owners": "TaffarelJr",
+    "Description": "Indent-aware console output for PowerShell scripts: banners, headers, name and value lines, progress lines that end with how it went, and status lines such as failure, success and warning.",
     "Score": 75,
-    "Published": "2026-12-18T20:33:05.203"
+    "Published": "2026-12-19T21:44:33.227"
   },
   {
-    "id": "AWS.Tools.ARCRegionswitch",
-    "Owners": "aws-dotnet-sdk-team",
-    "Description": "The ARCRegionswitch module of AWS Tools for PowerShell lets developers and administrators manage ARC - Region switch from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
+    "id": "MSCKite.Azure.Platform",
+    "Owners": "MSc356Admin",
+    "Description": "Lightweight automation for Azure platform engineering, developer enablement, and cloud operations.",
     "Score": 75,
-    "Published": "2026-12-18T20:31:22.12"
+    "Published": "2026-12-19T16:05:46.493"
+  },
+  {
+    "id": "VimTabCompletion",
+    "Owners": "K5eKCzBJw",
+    "Description": "Powershell Tab Completion for Vim",
+    "Score": 75,
+    "Published": "2026-12-19T22:10:31.633"
   }
 ]
