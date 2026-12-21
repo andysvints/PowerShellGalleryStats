@@ -1,72 +1,72 @@
 [
   {
-    "id": "MSGraphRestAPI",
-    "Owners": "andyval",
-    "Description": "Common Microsoft Graph commands (Entra users, groups, devices, Intune and Autopilot devices) built on plain REST calls through MSGraphRequest, without the Microsoft.Graph SDK.",
-    "Score": 80,
-    "Published": "2026-12-19T04:03:35.653"
-  },
-  {
-    "id": "Watch",
-    "Owners": "markwragg",
-    "Description": "A watch-command cmdlet for running a scriptblock until there is change.",
-    "Score": 80,
-    "Published": "2026-12-19T11:03:32.223"
-  },
-  {
-    "id": "Office365-Scoutnet-synk",
-    "Owners": "karl_t_scouterna,karl_t_lascout",
-    "Description": "Funktioner för att synkronisera Scoutnet med Microsoft 365.\n\nFör mer information, se dokumentationen: https://github.com/Scouterna/Office365-Scoutnet-synk/wiki\n\nUppgradering från tidigare versioner: https://github.com/Scouterna/Office365-Scoutnet-synk/wiki/Ny-version",
-    "Score": 80,
-    "Published": "2026-12-19T18:58:51.787"
-  },
-  {
-    "id": "AsBuiltReport.Microsoft.HyperV",
-    "Owners": "tpcarman",
-    "Description": "A PowerShell module to generate an as built report on the configuration of Microsoft Hyper-V hosts and failover clusters.",
+    "id": "Flynnel",
+    "Owners": "MarkusMcNugen",
+    "Description": "A K-aware, NUMA-aware work-stealing scheduler as PowerShell cmdlets and objects. The host's NUMA topology, CPU facts and cache allocation; job plans that resolve a worker count, a leaf shape and an execution tier for this machine; the worker pool and its spin, split and IO dials; kernels over arrays, files and text that run on the scheduler's own threads; racing, where several implementations start together and the first tolerable answer wins; CPU-plus-GPU hybrid dispatch; the GPU as a shared-memory peer with lanes, waves and resident ops; work stealing across processes through memory-mapped deques; per-host calibration; and the dispatch trace, call sites and occupancy the scheduler measures about itself. Bound directly to Rust with PoWerRuSt (pwrs), Rust bindings for writing PowerShell binary modules in the spirit of PyO3: the cmdlets are the library, not a wrapper over a command line. Anything over many items is taken in one call, because the boundary is a hundred times cheaper amortized than per item. Every cmdlet answers to a shorter name with the Fly prefix. Windows x64 and Linux x64 in one module, on PowerShell 7 and Windows PowerShell 5.1. Source and issues at https://github.com/Variably-Constant/Flynnel; the binding framework at https://github.com/Variably-Constant/PWRS and https://crates.io/crates/PoWerRuSt.",
     "Score": 75,
-    "Published": "2026-12-19T09:28:45.073"
+    "Published": "2026-12-20T22:36:54.927"
   },
   {
-    "id": "Bylaw",
-    "Owners": "markwragg",
-    "Description": "A Pester-style PowerShell DSL that compiles desired-state policy descriptions to Azure Policy definition JSON (EPAC-compatible).",
+    "id": "TaffarelJr.TestKit",
+    "Owners": "TaffarelJr",
+    "Description": "A small test kit for PowerShell test files written as plain scripts rather than Pester blocks: assertions that are counted and printed, a pass and fail count that becomes the file's exit code, and a way to skip a file on purpose.",
     "Score": 75,
-    "Published": "2026-12-19T15:29:22.203"
+    "Published": "2026-12-20T05:48:25.807"
   },
   {
     "id": "TaffarelJr.Tally",
     "Owners": "TaffarelJr",
     "Description": "Tagged counters for PowerShell scripts: add to the count of each tag you choose, read every count as a name and a value to sort, total, show or hand to another process, or clear them.",
     "Score": 75,
-    "Published": "2026-12-19T21:52:37.96"
+    "Published": "2026-12-20T01:40:20.29"
   },
   {
-    "id": "TaffarelJr.FileText",
-    "Owners": "TaffarelJr",
-    "Description": "Reads a text file with its encoding and line ending, and writes text back in the encoding the file already had. Replaces a token in one file, or in the contents and names under a folder.",
+    "id": "SubEtha",
+    "Owners": "MarkusMcNugen",
+    "Description": "Shared memory between processes, as PowerShell cmdlets and objects. Rings, queues, channels, locks, atomics, counters and shared collections that several processes on one machine read and write at the same time, each backed by a memory-mapped file that outlives the session that made it. A New- cmdlet makes one and an Open- cmdlet attaches to one another process has already made; the object either one returns carries the operations as methods, and Send-SubEthaItem and Receive-SubEthaItem move items through the pipeline. Bytes cross as byte[] pinned in place rather than copied, and a lock or a hold comes back as an object that releases on Release(), Dispose() or collection. Every cmdlet answers to a shorter name with the SE prefix. Bound directly to Rust with PoWerRuSt (pwrs), Rust bindings for writing PowerShell binary modules in the spirit of PyO3: the cmdlets are the library, not a wrapper over a command line. Windows x64, Linux x64 and macOS arm64 in one module, on PowerShell 7 and Windows PowerShell 5.1. Source and issues at https://github.com/Variably-Constant/SubEtha; the binding framework at https://github.com/Variably-Constant/PWRS and https://crates.io/crates/PoWerRuSt.",
     "Score": 75,
-    "Published": "2026-12-19T21:51:05.49"
-  },
-  {
-    "id": "TaffarelJr.ConsoleOutput",
-    "Owners": "TaffarelJr",
-    "Description": "Indent-aware console output for PowerShell scripts: banners, headers, name and value lines, progress lines that end with how it went, and status lines such as failure, success and warning.",
-    "Score": 75,
-    "Published": "2026-12-19T21:44:33.227"
+    "Published": "2026-12-20T15:23:26.15"
   },
   {
     "id": "MSCKite.Azure.Platform",
     "Owners": "MSc356Admin",
     "Description": "Lightweight automation for Azure platform engineering, developer enablement, and cloud operations.",
     "Score": 75,
-    "Published": "2026-12-19T16:05:46.493"
+    "Published": "2026-12-20T18:57:02.947"
+  },
+  {
+    "id": "PwrSvg",
+    "Owners": "Deshi-Works",
+    "Description": "PowerShell module for rendering SVG files to raw image buffers using SkiaSharp, optimized for terminal and pipeline integration.",
+    "Score": 75,
+    "Published": "2026-12-20T01:17:46.55"
   },
   {
     "id": "VimTabCompletion",
     "Owners": "K5eKCzBJw",
     "Description": "Powershell Tab Completion for Vim",
     "Score": 75,
-    "Published": "2026-12-19T22:10:31.633"
+    "Published": "2026-12-20T21:20:26.55"
+  },
+  {
+    "id": "MyJavaManager",
+    "Owners": "VouDoo",
+    "Description": "Install, update and switch between Java versions on Windows, from PowerShell.",
+    "Score": 75,
+    "Published": "2026-12-20T22:06:38.577"
+  },
+  {
+    "id": "adoscope",
+    "Owners": "FrancescoMarotta",
+    "Description": "Read-only audit of an Azure DevOps Services organization: security, governance, hygiene and cost findings.",
+    "Score": 70,
+    "Published": "2026-12-20T18:49:12.917"
+  },
+  {
+    "id": "fullscreen",
+    "Owners": "trackd",
+    "Description": "fullscreen terminal apps, visual TUI designer and custom PowerShell TUIs.",
+    "Score": 70,
+    "Published": "2026-12-21T00:18:51.93"
   }
 ]
