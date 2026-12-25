@@ -1,72 +1,72 @@
 [
   {
-    "id": "RoyalDocument.PowerShell",
-    "Owners": "StefanKoell,hdocsek",
-    "Description": "The RoyalDocument.PowerShell module provides easy manipulation of Royal TS/X documents (Royal TS/X is a cross-platform remote connection management tool). New documents can be created and existing documents can be modified. The module also provides a number of cmdlets to create, update or delete connections, folders, tasks, credentials and more.\r\n \r\n    For support: https://www.royalapps.com/go/support \r\n    For more information: https://docs.royalapps.com/products/scripting/document\r\n    ",
-    "Score": 90,
-    "Published": "2026-12-23T21:59:14.563"
-  },
-  {
-    "id": "PSParseHTML",
-    "Owners": "Przemyslaw.Klys",
-    "Description": "Module that allows to manipulate, parse, format and optimize HTML, JavaScript and CSS",
-    "Score": 85,
-    "Published": "2026-12-23T18:22:08.94"
-  },
-  {
-    "id": "Visio",
-    "Owners": "saveenr,VisioAutomation,SevenPens",
-    "Description": "Visio PowerShell - Automation cmdlets for Visio version 2010 and above",
+    "id": "PSDataRepository",
+    "Owners": "ondrej",
+    "Description": "A PowerShell module for working with data repositories (FileSystem, AzureBlob, AzureQueue, AzureKeyVault, etc.) in a session-based approach.",
     "Score": 80,
-    "Published": "2026-12-23T02:12:25.48"
+    "Published": "2026-12-24T20:24:22.97"
   },
   {
-    "id": "Subnet",
-    "Owners": "markwragg",
-    "Description": "A PowerShell module for cmdlets related to network subnet calculations",
+    "id": "Office365-Scoutnet-synk",
+    "Owners": "karl_t_scouterna,karl_t_lascout",
+    "Description": "Funktioner för att synkronisera Scoutnet med Microsoft 365.\n\nFör mer information, se dokumentationen: https://github.com/Scouterna/Office365-Scoutnet-synk/wiki\n\nUppgradering från tidigare versioner: https://github.com/Scouterna/Office365-Scoutnet-synk/wiki/Ny-version",
     "Score": 80,
-    "Published": "2026-12-23T22:06:47.413"
+    "Published": "2026-12-24T20:47:22.98"
   },
   {
-    "id": "msix",
-    "Owners": "sanderdewit",
-    "Description": "Enterprise-grade MSIX packaging automation. PSF (TMurgent) injection with the full RegLegacy + MFR fixup palette, context menus, signing, CI/CD pipeline, compatibility investigation (procmon + DebugView trace parsing), sandbox debug helper, App Attach VHDX/CIM generator, Win32 App Isolation, AppData helpers, accelerator import, deployment-script templates, heuristic heuristic auto-fixers (uninstaller / Run-key / VC runtime / capability / splash / alias / version-bump), package compare, and a Pester test suite.",
+    "id": "MyJavaManager",
+    "Owners": "VouDoo",
+    "Description": "Install, update and switch between Java versions on Windows, from PowerShell.",
     "Score": 80,
-    "Published": "2026-12-23T13:35:35.44"
+    "Published": "2026-12-24T14:20:49.8"
   },
   {
-    "id": "StablecoinHotSubmit",
-    "Owners": "stablecoinhot",
-    "Description": "Submit stablecoin businesses and products to the stablecoin.hot directory using an API token.",
+    "id": "Portal",
+    "Owners": "VouDoo",
+    "Description": "A simple remote connections manager for PowerShell in PowerShell.",
     "Score": 75,
-    "Published": "2026-12-23T23:34:34.31"
+    "Published": "2026-12-24T14:42:50.84"
   },
   {
-    "id": "Bylaw",
-    "Owners": "markwragg",
-    "Description": "A Pester-style PowerShell DSL that compiles desired-state policy descriptions to Azure Policy definition JSON (EPAC-compatible).",
+    "id": "IPv4Toolbox",
+    "Owners": "toups",
+    "Description": "Module to assist in the manipulation of IPv4 Addresses and Subnets.",
     "Score": 75,
-    "Published": "2026-12-23T10:41:25.417"
+    "Published": "2026-12-24T17:09:24.1"
   },
   {
-    "id": "AWS.Tools.BCMDashboards",
-    "Owners": "aws-dotnet-sdk-team",
-    "Description": "The BCMDashboards module of AWS Tools for PowerShell lets developers and administrators manage AWS Billing and Cost Management Dashboards from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
-    "Score": 75,
-    "Published": "2026-12-23T20:22:38.253"
+    "id": "Wharfkey",
+    "Owners": "jahmed",
+    "Description": "One local page for your Podman, Docker and Kubernetes apps: start, stop, open, manage images and compose projects, and find test logins. Start it with Start-Wharfkey.",
+    "Score": 70,
+    "Published": "2026-12-24T19:56:24.843"
   },
   {
-    "id": "AWS.Tools.BCMRecommendedActions",
-    "Owners": "aws-dotnet-sdk-team",
-    "Description": "The BCMRecommendedActions module of AWS Tools for PowerShell lets developers and administrators manage AWS Billing And Cost Management Recommended Actions from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
-    "Score": 75,
-    "Published": "2026-12-23T20:21:39.593"
+    "id": "SHIRDoctor",
+    "Owners": "AShakerQA",
+    "Description": "Read-only health reports for Azure Data Factory self-hosted integration runtimes.",
+    "Score": 65,
+    "Published": "2026-12-25T00:21:14.263"
   },
   {
-    "id": "AWS.Tools.ARCRegionswitch",
-    "Owners": "aws-dotnet-sdk-team",
-    "Description": "The ARCRegionswitch module of AWS Tools for PowerShell lets developers and administrators manage ARC - Region switch from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
-    "Score": 75,
-    "Published": "2026-12-23T20:21:53.363"
+    "id": "EzPy",
+    "Owners": "Start-Automating",
+    "Description": "Easy Python in PowerShell",
+    "Score": 65,
+    "Published": "2026-12-24T23:13:04.807"
+  },
+  {
+    "id": "Bsn.Common",
+    "Owners": "soroshsabz",
+    "Description": "Shared internal helpers for the Bsn.* module family: operating system detection and common types.",
+    "Score": 65,
+    "Published": "2026-12-24T22:36:18.92"
+  },
+  {
+    "id": "Get-ServiceAccountReport",
+    "Owners": "Powerscripting",
+    "Description": "Dienstkonten sind die Konten, die niemand anfasst: Kennwort seit Jahren gleich, läuft nie ab, oft mehr Rechte\nals nötig. Hat ein solches Konto einen Dienstprinzipalnamen (SPN), kann jeder Domänenbenutzer ein Kerberos-Ticket\ndafür anfordern und das Kennwort offline erraten (Kerberoasting).\n\nAls Dienstkonto zählt das Skript:\n  - Benutzerkonten mit SPN (ohne krbtgt),\n  - gruppenverwaltete und eigenständige verwaltete Dienstkonten (gMSA, MSA),\n  - Benutzerkonten, deren Anmeldename auf -NamePattern passt (Standard: svc*, srv*, service*, sa_*, sql*),\n  - alle Benutzerkonten unter -SearchBase, wenn angegeben.\n\nBewertung:\n  - KRITISCH: Benutzerkonto mit SPN in einer privilegierten Gruppe (Domänen-, Organisations-, Schema-Admins,\n    Administratoren, Konten-, Server-, Sicherungs-Operatoren), oder uneingeschränkte Delegierung.\n  - WARNUNG: privilegiertes Dienstkonto ohne SPN, Kennwort älter als -MaxPasswordAgeDays, SPN ohne erzwungenes\n    AES (Tickets mit RC4 möglich), Delegierung mit Protokollübergang, aktiviert, aber seit -InactiveDays Tagen\n    nicht angemeldet.\n  - OK: alles andere. gMSA wechseln ihr Kennwort selbst und gelten als Ziel.\n\nMit -ScanUsage fragt das Skript die Server per WinRM nach Diensten und geplanten Aufgaben, die unter einem\nder Konten laufen. So zeigt sich, wo ein Kennwortwechsel etwas trifft und welche Konten niemand mehr nutzt.\nAnwendungen mit eigenem Kennwortspeicher (Verbindungszeichenfolgen, IIS-Anwendungspools, Skripte) findet es nicht.\n\nDas Skript liest nur und ändert nichts.\n\n",
+    "Score": 60,
+    "Published": "2026-12-24T13:58:56.393"
   }
 ]
