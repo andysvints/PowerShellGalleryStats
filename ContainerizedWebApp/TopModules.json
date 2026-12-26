@@ -4,69 +4,69 @@
     "Owners": "ondrej",
     "Description": "A PowerShell module for working with data repositories (FileSystem, AzureBlob, AzureQueue, AzureKeyVault, etc.) in a session-based approach.",
     "Score": 80,
-    "Published": "2026-12-24T20:24:22.97"
+    "Published": "2026-12-25T16:30:56.167"
   },
   {
-    "id": "Office365-Scoutnet-synk",
-    "Owners": "karl_t_scouterna,karl_t_lascout",
-    "Description": "Funktioner för att synkronisera Scoutnet med Microsoft 365.\n\nFör mer information, se dokumentationen: https://github.com/Scouterna/Office365-Scoutnet-synk/wiki\n\nUppgradering från tidigare versioner: https://github.com/Scouterna/Office365-Scoutnet-synk/wiki/Ny-version",
+    "id": "PSPreworkout",
+    "Owners": "SamErde",
+    "Description": "A special mix of tools to help jump start your PowerShell session!",
     "Score": 80,
-    "Published": "2026-12-24T20:47:22.98"
+    "Published": "2026-12-25T18:09:24.427"
   },
   {
-    "id": "MyJavaManager",
-    "Owners": "VouDoo",
-    "Description": "Install, update and switch between Java versions on Windows, from PowerShell.",
-    "Score": 80,
-    "Published": "2026-12-24T14:20:49.8"
-  },
-  {
-    "id": "Portal",
-    "Owners": "VouDoo",
-    "Description": "A simple remote connections manager for PowerShell in PowerShell.",
-    "Score": 75,
-    "Published": "2026-12-24T14:42:50.84"
-  },
-  {
-    "id": "IPv4Toolbox",
-    "Owners": "toups",
-    "Description": "Module to assist in the manipulation of IPv4 Addresses and Subnets.",
-    "Score": 75,
-    "Published": "2026-12-24T17:09:24.1"
-  },
-  {
-    "id": "Wharfkey",
-    "Owners": "jahmed",
-    "Description": "One local page for your Podman, Docker and Kubernetes apps: start, stop, open, manage images and compose projects, and find test logins. Start it with Start-Wharfkey.",
+    "id": "SnapshotVM",
+    "Owners": "abdoulayendao007",
+    "Description": "Snapshot every disk (OS and data) of an Azure VM in a few steps, from a window or the console. Finds the VM in every visible subscription with Azure Resource Graph, names each snapshot consistently, copies and computes tags from configurable rules, disables network access by default, asks for confirmation and writes a CSV report. Supports -WhatIf. Not a backup solution: for scheduled or multi-disk consistent backups, use Azure Backup or VM restore points.",
     "Score": 70,
-    "Published": "2026-12-24T19:56:24.843"
+    "Published": "2026-12-25T10:09:03.257"
   },
   {
-    "id": "SHIRDoctor",
-    "Owners": "AShakerQA",
-    "Description": "Read-only health reports for Azure Data Factory self-hosted integration runtimes.",
+    "id": "Update-AllTheThings",
+    "Owners": "SamErde",
+    "Description": "Dot-source this script, then call Update-AllTheThings to update selected PowerShell resources, packages and command-line tools interactively or unattended.",
+    "Score": 70,
+    "Published": "2026-12-25T18:09:52.76"
+  },
+  {
+    "id": "PwshLocalFoundry",
+    "Owners": "OlivierMiossec",
+    "Description": "PowerShell module to interact with Azure AI Foundry local CLI and SDK",
     "Score": 65,
-    "Published": "2026-12-25T00:21:14.263"
+    "Published": "2026-12-25T21:19:00.017"
   },
   {
-    "id": "EzPy",
-    "Owners": "Start-Automating",
-    "Description": "Easy Python in PowerShell",
+    "id": "ozo-lab-implement-prerequisites",
+    "Owners": "alievertz",
+    "Description": "The ozo-lab-implement-prerequisites script prepares a Windows host for the One Zero One (OZO) Lab. It replaces ozo-ad-lab-implement-customization-prerequisites and ozo-ad-lab-implement-installation-prerequisites. Choose one mode:\n\n-Customization prepares a host to build the custom ISOs: it enables Hyper-V, adds an account to the Hyper-V Administrators group, installs the Windows ADK Deployment Tools, downloads and extracts the OZO Lab release to C:\\ozo-lab, where that account can edit the answer files and build scripts in Builds, downloads the Windows evaluation ISOs and the Linux ISOs, and creates the lab network. Then ozo-lab-customize-isos builds the custom ISOs, which you hand to whoever installs the lab: OZO-AD-Lab-Windows-Client.iso and OZO-AD-Lab-Windows-Server.iso for the Active Directory lab, and OZO-Linux-Lab-AlmaLinux.iso and OZO-Linux-Lab-Debian.iso for the Linux lab. The Windows ISOs contain Microsoft's evaluation software, so hand them only to people building the lab for the same organisation as you, and don't publish them. The account added to the Hyper-V Administrators group is the one running the script. If your desktop is signed in as a different account (for example, a standard user who elevated with separate admin credentials), the script asks which account to add; -Member chooses it in advance.\n\n-Installation prepares a host to run the lab VMs: it enables Hyper-V, adds an account to the Hyper-V Administrators group, checks for the custom ISOs from the customization step (and warns, without failing, about any that are missing, because you need only the ones for the lab you're building), and creates the lab network. The account added to the Hyper-V Administrators group is the one running the script. If your desktop is signed in as a different account (for example, a standard user who elevated with separate admin credentials), the script asks which account to add; -Member chooses it in advance.\n\nEvery step checks first and changes only what is missing, so you can run the script again at any time. The lab network is the internal switch \"OZO Lab NAT\" with the host address 172.16.1.1/24 and a NAT for 172.16.1.0/24. A host that already has the older \"OZO AD Lab NAT\" switch keeps using it. If both switches exist, the script stops and asks you to choose one with -InternalSwitchName.\n\nWindows Server hosts are supported but untested: on Server, the script installs the Hyper-V role and its management tools with Install-WindowsFeature instead of enabling the client feature. Reports of how it goes are welcome.\n\nRestarts: enabling Hyper-V needs a restart. The script then skips the lab network, asks whether to restart now, and shows the exact command to run again after the restart. It never restarts without asking, and never asks with -WhatIf. In a PowerShell session started with -NonInteractive, the script asks nothing: it adds the account running it to the Hyper-V Administrators group and leaves the restart to you.\n\nThe script writes one OZOLabPrerequisiteResult object per step to the pipeline, and writes its messages through OZOLogger. It exits with 0 when every prerequisite is satisfied, 3010 when a restart is needed, and 1 when any step failed.\n",
     "Score": 65,
-    "Published": "2026-12-24T23:13:04.807"
+    "Published": "2026-12-25T16:59:46.78"
   },
   {
-    "id": "Bsn.Common",
-    "Owners": "soroshsabz",
-    "Description": "Shared internal helpers for the Bsn.* module family: operating system detection and common types.",
+    "id": "ozo-lab-customize-isos",
+    "Owners": "alievertz",
+    "Description": "The ozo-lab-customize-isos script builds four ISOs from the installer ISOs and the OZO Lab release in the lab folder, and saves them in your Downloads folder: OZO-AD-Lab-Windows-Client.iso and OZO-AD-Lab-Windows-Server.iso for the Active Directory lab, and OZO-Linux-Lab-AlmaLinux.iso and OZO-Linux-Lab-Debian.iso for the Linux lab. Use -AD or -Linux to build only one lab's ISOs. It is the customization operator's last step: hand the ISOs, except Linux ISOs built with your SSH key (-PublicKeyPath), to whoever installs the lab, who runs ozo-lab-implement-prerequisites -Installation and then ozo-lab-create-vms. The ISOs erase the first disk of the computer that starts from them, so use them only in the lab VMs. Don't publish them. The Windows ISOs contain Microsoft's evaluation software, so hand them only to people building the lab for the same organisation as you.\n\nRun ozo-lab-implement-prerequisites -Customization first; it installs the Windows ADK Deployment Tools, extracts the OZO Lab release to C:\\ozo-lab and downloads the installer ISOs into its ISO folder.\n\nThe script writes its messages through OZOLogger, and exits with 0 when every ISO it was asked to build was built, saved from an earlier run or skipped because it already existed, and 1 otherwise. The NOTES section describes how each ISO is built, where it is saved and what the script does when something goes wrong.\n",
     "Score": 65,
-    "Published": "2026-12-24T22:36:18.92"
+    "Published": "2026-12-25T17:19:29.663"
   },
   {
-    "id": "Get-ServiceAccountReport",
-    "Owners": "Powerscripting",
-    "Description": "Dienstkonten sind die Konten, die niemand anfasst: Kennwort seit Jahren gleich, läuft nie ab, oft mehr Rechte\nals nötig. Hat ein solches Konto einen Dienstprinzipalnamen (SPN), kann jeder Domänenbenutzer ein Kerberos-Ticket\ndafür anfordern und das Kennwort offline erraten (Kerberoasting).\n\nAls Dienstkonto zählt das Skript:\n  - Benutzerkonten mit SPN (ohne krbtgt),\n  - gruppenverwaltete und eigenständige verwaltete Dienstkonten (gMSA, MSA),\n  - Benutzerkonten, deren Anmeldename auf -NamePattern passt (Standard: svc*, srv*, service*, sa_*, sql*),\n  - alle Benutzerkonten unter -SearchBase, wenn angegeben.\n\nBewertung:\n  - KRITISCH: Benutzerkonto mit SPN in einer privilegierten Gruppe (Domänen-, Organisations-, Schema-Admins,\n    Administratoren, Konten-, Server-, Sicherungs-Operatoren), oder uneingeschränkte Delegierung.\n  - WARNUNG: privilegiertes Dienstkonto ohne SPN, Kennwort älter als -MaxPasswordAgeDays, SPN ohne erzwungenes\n    AES (Tickets mit RC4 möglich), Delegierung mit Protokollübergang, aktiviert, aber seit -InactiveDays Tagen\n    nicht angemeldet.\n  - OK: alles andere. gMSA wechseln ihr Kennwort selbst und gelten als Ziel.\n\nMit -ScanUsage fragt das Skript die Server per WinRM nach Diensten und geplanten Aufgaben, die unter einem\nder Konten laufen. So zeigt sich, wo ein Kennwortwechsel etwas trifft und welche Konten niemand mehr nutzt.\nAnwendungen mit eigenem Kennwortspeicher (Verbindungszeichenfolgen, IIS-Anwendungspools, Skripte) findet es nicht.\n\nDas Skript liest nur und ändert nichts.\n\n",
+    "id": "PwshAzureFoundry",
+    "Owners": "OlivierMiossec",
+    "Description": "Call, list, deploy and locate models on an Azure AI Foundry resource from PowerShell.",
+    "Score": 65,
+    "Published": "2026-12-25T18:57:34.89"
+  },
+  {
+    "id": "PSParseHTML",
+    "Owners": "Przemyslaw.Klys",
+    "Description": "Module that allows to manipulate, parse, format and optimize HTML, JavaScript and CSS",
+    "Score": 65,
+    "Published": "2026-12-25T20:15:41.867"
+  },
+  {
+    "id": "PowerShellUniversal.Component.Tour.Demo",
+    "Owners": "Eizedev",
+    "Description": "Showcase app for PowerShellUniversal.Component.Tour (docs: https://powershell-universal-components.eize.dev/tour/demo/): a machine portal that explains itself with a tour, a guided first order, hints and a checklist, all with invented data.",
     "Score": 60,
-    "Published": "2026-12-24T13:58:56.393"
+    "Published": "2026-12-25T18:57:01.097"
   }
 ]
