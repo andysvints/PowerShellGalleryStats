@@ -1,72 +1,72 @@
 [
   {
-    "id": "XurrentHelpers",
-    "Owners": "fasteiner,fabsteiner",
-    "Description": "A PowerShell Module by techwork data GmbH containing cmdlets making Xurrent adminstration easier and more efficient",
-    "Score": 80,
-    "Published": "2026-12-26T16:21:59.52"
+    "id": "Flynnel",
+    "Owners": "MarkusMcNugen",
+    "Description": "Commands that run work on all the processors of your computer. They calculate with arrays, read and check many files, and search and change text. You give a command a whole array or a list of files in one call, and the command divides the work between the processors. Other commands run functions that you compile to WebAssembly, run programs on a graphics card, calculate with many matrices in one call, send items between runspaces, and show how long the parts of a call took. The commands call the Rust library Flynnel directly. Every command also has a shorter name with the prefix Fly. The module runs on Windows x64 and Linux x64. It needs PowerShell 7.4 or later, or Windows PowerShell 5.1. The documentation is at https://wiki.variablyconstant.com/flynnel/. The source code is at https://github.com/Variably-Constant/Flynnel. The module is made with PoWerRuSt, https://github.com/Variably-Constant/PWRS.",
+    "Score": 75,
+    "Published": "2026-12-27T19:07:28.753"
   },
   {
-    "id": "DastaExcelInspector",
-    "Owners": "DastaGmbH",
-    "Description": "Check local XLSX exports for hidden sheets, columns, rows and cell notes. Returns per-file counts and incomplete checks. Requires Python 3.10+ and dasta-excel-inspector 0.1.0.",
+    "id": "Zstd",
+    "Owners": "MarkusMcNugen",
+    "Description": "Zstandard (zstd) compression for PowerShell. PowerShell has no zstd command of its own. .NET 11, under PowerShell 7.7, adds a zstd stream class; Windows PowerShell 5.1 and PowerShell 7.6 have neither. This module adds Compress-Zstd, Expand-Zstd and New-ZstdDictionary. They use libzstd 1.6.0, the reference implementation, which is part of the module. They work with files and with bytes in the pipeline, at levels 1 to 22, with up to 256 worker threads and with trained dictionaries. Every output has a checksum, and -MaxMemory limits the memory that a command uses. Bound directly to Rust with PoWerRuSt (pwrs), Rust bindings for writing PowerShell binary modules in the spirit of PyO3: the cmdlets are the library, not a wrapper over a command line. The module runs on Windows x64 and Arm64, in PowerShell 7.4 or later and in Windows PowerShell 5.1. It does not need the Visual C++ Redistributable. Source and issues: https://github.com/Variably-Constant/Zstd. PoWerRuSt: https://github.com/Variably-Constant/PWRS and https://crates.io/crates/PoWerRuSt.",
+    "Score": 75,
+    "Published": "2026-12-27T19:25:57.477"
+  },
+  {
+    "id": "MSCKite.Azure.Platform",
+    "Owners": "MSc356Admin",
+    "Description": "Lightweight automation for Azure platform engineering, developer enablement, and cloud operations.",
+    "Score": 75,
+    "Published": "2026-12-27T08:25:38.873"
+  },
+  {
+    "id": "UnmanagedLayersAnalyser",
+    "Owners": "powerthomas",
+    "Description": "Finds, compares and removes unmanaged layers in Power Platform / Dataverse managed solutions. Guided or in a pipeline, signed in through Azure CLI, without an app registration.",
     "Score": 70,
-    "Published": "2026-12-26T12:21:53.997"
+    "Published": "2026-12-27T21:26:31.91"
   },
   {
     "id": "Test-BackupRestore",
     "Owners": "Powerscripting",
     "Description": "Ein erfolgreicher Backup-Job und ein bestandener Verify-Job auf dem Proxmox Backup Server sagen nur,\ndass die Daten unverändert gespeichert sind. Ob sich daraus eine lauffähige VM machen lässt, zeigt erst\neine Wiederherstellung. Dieses Skript übernimmt den mechanischen Teil davon:\n\n1. Es prüft, dass die Ziel-VMID frei ist, das Archiv existiert und der Zielspeicher VM-Datenträger\n   aufnehmen kann. Den Verifikationsstatus des PBS zeigt es im Ergebnis an.\n2. Es stellt das Backup unter der Ziel-VMID wieder her, mit neuer MAC-Adresse (unique) und ohne\n   automatischen Start. Eine vorhandene VM wird nie überschrieben, der Restore läuft mit force=0 und Proxmox lehnt eine belegte VMID selbst ab.\n3. Es trennt alle Netzwerkkarten der Test-VM (link_down), setzt onboot und protection auf 0 und\n   verhindert so, dass die Kopie im Produktivnetz auftaucht oder nach einem Neustart des Hosts startet.\n4. Mit -BootTest startet es die VM und wartet, bis der QEMU Guest Agent antwortet. Das beweist, dass\n   Betriebssystem und Agent hochkommen. Dienste und Anwendungsdaten prüft es nicht.\n5. Mit -Cleanup stoppt und löscht es die Test-VM samt Datenträgern wieder. Ohne -Cleanup bleibt sie zur\n   manuellen Prüfung erhalten.\n6. Mit -EvidencePath hängt es das Ergebnis an eine JSON-Datei an, auch wenn der Test fehlschlägt.\n   Invoke-BackupRecoverySuite liest sie als Restore-Nachweis.\n\nDie Spalte Ergebnis ist OK, wenn Restore und Boot-Test gelungen sind und nichts liegen geblieben ist. Ohne\n-BootTest steht dort Warnung: Der Restore lief, ob die VM startet, ist nicht belegt. Den Grund nennt die Spalte\nHinweis. Schlägt der Restore fehl, bricht das Skript mit einer Fehlermeldung ab.\n\nNur QEMU-VMs. Container-Backups lehnt das Skript ab.\n\n",
     "Score": 70,
-    "Published": "2026-12-26T13:04:35"
+    "Published": "2026-12-27T23:33:40.51"
   },
   {
-    "id": "OZOLogger",
-    "Owners": "alievertz",
-    "Description": "Provides a simple way to log to the Windows Event Log from PowerShell scripts.",
+    "id": "Trex",
+    "Owners": "MarkusMcNugen",
+    "Description": "TREX (Token Regular EXpression) is a regex-shaped pattern language over typed tokens. The lexer reads the input once into typed tokens and a pattern matches over them: a whole number, word, quoted string, IP address, URL, email address, timestamp, version and 17 more kinds are one atom each, and the whitespace between tokens is never written. A pattern can save a text under a name and require it again later, a balanced bracket group matches whole, and matching does not backtrack. Seventeen property axes measure the input at each position, and a pattern can use most of them as a condition.",
     "Score": 70,
-    "Published": "2026-12-26T22:40:20.683"
+    "Published": "2026-12-27T21:06:53.867"
   },
   {
-    "id": "ITOpsKit",
-    "Owners": "samirwave838",
-    "Description": "Three read-only Windows checks a support engineer runs first: a machine health snapshot, an event log digest grouped by source, and a pending-reboot test that says which check proved it. No writes, no dependencies, no telemetry. This is the free part of the ITOpsKit packs. The full Windows Maintenance, Active Directory and File Server Access Audit packs are at https://samirwave838.gumroad.com",
+    "id": "Get-UnmanagedLayers",
+    "Owners": "powerthomas",
+    "Description": "Replaced by the module UnmanagedLayersAnalyser. Finds, compares and removes unmanaged layers in Power Platform / Dataverse managed solutions. Runs interactively or in a pipeline and signs in through Azure CLI, without an app registration.",
     "Score": 65,
-    "Published": "2026-12-26T12:24:10.91"
+    "Published": "2026-12-27T21:33:05.23"
   },
   {
-    "id": "ozo-lab-implement-prerequisites",
-    "Owners": "alievertz",
-    "Description": "The ozo-lab-implement-prerequisites script prepares a Windows host for the One Zero One (OZO) Lab. It replaces ozo-ad-lab-implement-customization-prerequisites and ozo-ad-lab-implement-installation-prerequisites. Choose one mode:\n\n-Customization prepares a host to build the custom ISOs: it enables Hyper-V, adds an account to the Hyper-V Administrators group, installs the Windows ADK Deployment Tools, downloads and extracts the OZO Lab release to C:\\ozo-lab, where that account can edit the answer files and build scripts in Builds, downloads the Windows evaluation ISOs and the Linux ISOs, and creates the lab network. Then ozo-lab-customize-isos builds the custom ISOs, which you hand to whoever installs the lab: OZO-AD-Lab-Windows-Client.iso and OZO-AD-Lab-Windows-Server.iso for the Active Directory lab, and OZO-Linux-Lab-AlmaLinux.iso and OZO-Linux-Lab-Debian.iso for the Linux lab. The Windows ISOs contain Microsoft's evaluation software, so hand them only to people building the lab for the same organisation as you, and don't publish them. The account added to the Hyper-V Administrators group is the one running the script. If your desktop is signed in as a different account (for example, a standard user who elevated with separate admin credentials), the script asks which account to add; -Member chooses it in advance.\n\n-Installation prepares a host to run the lab VMs: it enables Hyper-V, adds an account to the Hyper-V Administrators group, checks for the custom ISOs from the customization step (and warns, without failing, about any that are missing, because you need only the ones for the lab you're building), and creates the lab network. The account added to the Hyper-V Administrators group is the one running the script. If your desktop is signed in as a different account (for example, a standard user who elevated with separate admin credentials), the script asks which account to add; -Member chooses it in advance.\n\nEvery step checks first and changes only what is missing, so you can run the script again at any time. The lab network is the internal switch \"OZO Lab NAT\" with the host address 172.16.1.1/24 and a NAT for 172.16.1.0/24. A host that already has the older \"OZO AD Lab NAT\" switch keeps using it. If both switches exist, the script stops and asks you to choose one with -InternalSwitchName.\n\nWindows Server hosts are supported but untested: on Server, the script installs the Hyper-V role and its management tools with Install-WindowsFeature instead of enabling the client feature. Reports of how it goes are welcome.\n\nRestarts: enabling Hyper-V needs a restart. The script then skips the lab network, asks whether to restart now, and shows the exact command to run again after the restart. It never restarts without asking, and never asks with -WhatIf. In a PowerShell session started with -NonInteractive, the script asks nothing: it adds the account running it to the Hyper-V Administrators group and leaves the restart to you.\n\nThe script writes one OZOLabPrerequisiteResult object per step to the pipeline, and writes its messages through OZOLogger. It exits with 0 when every prerequisite is satisfied, 3010 when a restart is needed, and 1 when any step failed.\n",
-    "Score": 65,
-    "Published": "2026-12-27T00:14:29.737"
-  },
-  {
-    "id": "ozo-lab-customize-isos",
-    "Owners": "alievertz",
-    "Description": "The ozo-lab-customize-isos script builds four ISOs from the installer ISOs and the OZO Lab release in the lab folder, and saves them in your Downloads folder: OZO-AD-Lab-Windows-Client.iso and OZO-AD-Lab-Windows-Server.iso for the Active Directory lab, and OZO-Linux-Lab-AlmaLinux.iso and OZO-Linux-Lab-Debian.iso for the Linux lab. Use -AD or -Linux to build only one lab's ISOs. It is the customization operator's last step: hand the ISOs, except Linux ISOs built with your SSH key (-PublicKeyPath), to whoever installs the lab, who runs ozo-lab-implement-prerequisites -Installation and then ozo-lab-create-vms. The ISOs erase the first disk of the computer that starts from them, so use them only in the lab VMs. Don't publish them. The Windows ISOs contain Microsoft's evaluation software, so hand them only to people building the lab for the same organisation as you.\n\nRun ozo-lab-implement-prerequisites -Customization first; it installs the Windows ADK Deployment Tools, extracts the OZO Lab release to C:\\ozo-lab and downloads the installer ISOs into its ISO folder.\n\nThe script writes its messages through OZOLogger, and exits with 0 when every ISO it was asked to build was built, saved from an earlier run or skipped because it already existed, and 1 otherwise. The NOTES section describes how each ISO is built, where it is saved and what the script does when something goes wrong.\n",
-    "Score": 65,
-    "Published": "2026-12-27T00:15:22.863"
-  },
-  {
-    "id": "ozo-lab-create-vms",
-    "Owners": "alievertz",
-    "Description": "The ozo-lab-create-vms script creates the virtual machines (VMs) for the One Zero One (OZO) labs in Hyper-V. It replaces ozo-ad-lab-create-vms and ozo-linux-lab-create-vms. With neither -AD nor -Linux, or with both, it creates the VMs of both labs; with one of them, it creates only that lab's VMs:\n\n-AD creates \"OZO AD Lab Windows AD Domain Controller\" (1 vCPU, dynamic memory from 512 MB to 2 GB) and \"OZO AD Lab Windows Client\" (2 vCPUs, dynamic memory from 512 MB to 4 GB) from the two custom ISOs, each with a 128 GB OS disk, Secure Boot with the Microsoft Windows template, and a virtual TPM. Start the domain controller first, or start both together: the client waits up to 45 minutes for the domain controller to answer.\n\n-Linux creates \"OZO Linux Lab AlmaLinux\" (4 vCPUs, 12 GB static memory, an 80 GB OS disk and four 10 GB data disks, nested virtualization and MAC address spoofing) and \"OZO Linux Lab Debian\" (2 vCPUs, 4 GB static memory, a 40 GB OS disk and two 10 GB data disks), with Secure Boot off, because the distributions don't sign the OpenZFS kernel modules.\n\nEvery VM is Generation 2, has the installation ISO as its first boot device, checkpoints and automatic checkpoints off, and all integration services on. DHCP guard and router guard are on for every VM except the domain controller, which is the lab's DHCP server.\n\nThe VMs connect to the \"OZO Lab NAT\" switch from ozo-lab-implement-prerequisites. A host that only has the older \"OZO AD Lab NAT\" switch keeps using it; if both exist, the script stops and asks you to choose one with -HyperVSwitch.\n\nFor an ISO whose path you don't give, the script looks in the Downloads folder of the account signed in to the desktop, which may not be the elevated account running the script; that's where ozo-lab-customize-isos saves the ISOs. If it can't tell who is signed in, or can't find that account's Downloads folder, it looks in the Downloads folder of the account running it. It looks only in the Downloads folder inside the account's profile folder, so if you moved yours, give the ISO paths. If File Explorer runs as more than one account in this session, the script can't tell whose Downloads folder to use, so a VM whose ISO path you didn't give is Invalid, unless it already exists; a VM whose ISO path you gave isn't affected.\n\nIf you elevated as a different account and didn't give an ISO's path, the script won't follow a link in the signed-in account's Downloads folder: a VM whose ISO is a link is Invalid, and so is every VM without a path if the folder itself is a link. Give the path to use it anyway. The script also logs a warning, but carries on, if a customized ISO that it found by its default name is marked as downloaded from the internet or another computer.\n\nBefore it creates anything, the script checks that the Hyper-V feature is enabled, that the switch exists and that the VHDX folder is writable. For each VM, it then checks that the ISO exists and that none of the VM's VHDX files exist yet. A VM that already exists is skipped. If a step fails part-way, the script removes that VM and deletes only the VHDX files that this run created. It warns if the VHDX drive would have less than 50 GB free once every new disk grows to its full size.\n\nWhen it creates both labs, a problem with one lab's VMs (for example, a missing ISO) doesn't stop the other lab's VMs from being created. A problem with the host stops both.\n\nThe script doesn't start the VMs; for each lab whose VMs it created, it ends with a message saying what to do next. It writes one OZOLabVMResult object per VM to the pipeline, AD lab first, and writes its messages through OZOLogger. Whichever labs it creates, it exits with 1 if any VM is Invalid, Failed or RollbackFailed, and with 0 otherwise.\n",
-    "Score": 65,
-    "Published": "2026-12-27T00:16:23.467"
-  },
-  {
-    "id": "DnsClientX",
+    "id": "PSWriteOffice",
     "Owners": "Przemyslaw.Klys",
-    "Description": "DnsClientX is PowerShell module that allows you to query DNS servers for information. It supports DNS over UDP, TCP and DNS over HTTPS (DoH) and DNS over TLS (DoT). It supports multiple types of DNS queries and can be used to query public DNS servers, private DNS servers and has built-in DNS Providers.",
+    "Description": "PowerShell document automation for Office, PDF, Project, Access, EPUB, iWork, OneNote, Jupyter notebooks, OpenDocument, email, and text formats. Create, edit, inspect, and convert through OfficeIMO without Microsoft Office installed.",
     "Score": 65,
-    "Published": "2026-12-26T14:02:40.333"
+    "Published": "2026-12-27T21:05:17.807"
   },
   {
-    "id": "SchoolLab",
-    "Owners": "tarqez",
-    "Description": "A PowerShell module for managing Windows 10 and 11 computer labs on a local network (LAN) from a single admin workstation, with no Active Directory required.\r\n\r\nKey Features:\r\n- Manage multiple named labs from the CLI\r\n- Power on computers via Wake-on-LAN, restart, shut down, check WinRM connectivity, and sync clocks via NTP\r\n- Create, update, disconnect, and cleanly remove shared local accounts and profiles\r\n- Run ad-hoc PowerShell script blocks or local .ps1 scripts across all lab computers (Invoke-LabCommand / lab)\r\n- Configure a dedicated lab prompt and terminal title (Initialize-LabShell)",
+    "id": "AdminByRequest",
+    "Owners": "colombeen,rousseauxy",
+    "Description": "Module to interact with the Admin by Request APIs",
+    "Score": 65,
+    "Published": "2026-12-27T15:00:20.473"
+  },
+  {
+    "id": "Get-VirtualizationLicenseInventory",
+    "Owners": "Powerscripting",
+    "Description": "Vor einem Wechsel der Virtualisierung oder einer Verlängerung fragt jeder Anbieter dieselben Zahlen ab, und\nsie liegen selten an einem Ort. Das Skript liest sie aus bis zu vier Quellen und rechnet nach den Regeln, die\nder Guide \"Lizenzen nach VMware\" beschreibt. Es ändert nichts.\n\nQuellen (beliebig kombinierbar):\n  -HyperVHost    Hyper-V-Hosts über WinRM: Sockel, Kerne, Cluster, VMs und ihr Gastbetriebssystem.\n  -ProxmoxServer Proxmox VE über die API mit einem API-Token (Rolle PVEAuditor für Benutzer und Token genügt).\n  -VCenter       vCenter oder ESXi über VMware PowerCLI, wenn das Modul installiert ist.\n  -InputCsv      Eigene Liste mit den Spalten Plattform;Cluster;Host;Sockel;Kerne;VMs;WindowsVMs für Hosts,\n                 die sich nicht abfragen lassen.\n\nJe Host rechnet das Skript:\n  - Windows Server: lizenziert werden alle physischen Kerne, mindestens 8 je Prozessor und 16 je Server\n    (Spalte WinKerne). Standard deckt damit 2 VMs, für je 2 weitere wird der Host erneut voll lizenziert\n    (Spalte StandardKerne). Datacenter deckt beliebig viele VMs (Spalte DatacenterKerne).\n  - Cluster: Jeder Host braucht Lizenzen für alle Windows-VMs, die auf ihm laufen dürfen. Das Skript rechnet\n    deshalb mit den Windows-VMs des ganzen Clusters (Spalte WindowsVMsLizenz). Mit -NoVmMobility zählt nur,\n    was gerade auf dem Host läuft.\n  - VMware (VVF, VCF): je Kern, mindestens 16 je Prozessor (Spalte VMwareKerne).\n  - Proxmox: Subscription je Sockel (Spalte ProxmoxSockel).\nMit -StandardPrice und -DatacenterPrice (Preis je 16-Kern-Paket aus deinem Angebot) kommt je Host der\ngünstigere Weg dazu. Ohne Preise bleibt es bei den Kernzahlen.\n\nAm Ende steht je Cluster und insgesamt eine Summenzeile.\n\n",
     "Score": 60,
-    "Published": "2026-12-26T17:46:26.95"
+    "Published": "2026-12-27T23:47:58.187"
   }
 ]
