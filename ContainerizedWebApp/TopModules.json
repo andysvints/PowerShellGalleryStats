@@ -1,72 +1,72 @@
 [
   {
-    "id": "Flynnel",
-    "Owners": "MarkusMcNugen",
-    "Description": "Commands that run work on all the processors of your computer. They calculate with arrays, read and check many files, and search and change text. You give a command a whole array or a list of files in one call, and the command divides the work between the processors. Other commands run functions that you compile to WebAssembly, run programs on a graphics card, calculate with many matrices in one call, send items between runspaces, and show how long the parts of a call took. The commands call the Rust library Flynnel directly. Every command also has a shorter name with the prefix Fly. The module runs on Windows x64 and Linux x64. It needs PowerShell 7.4 or later, or Windows PowerShell 5.1. The documentation is at https://wiki.variablyconstant.com/flynnel/. The source code is at https://github.com/Variably-Constant/Flynnel. The module is made with PoWerRuSt, https://github.com/Variably-Constant/PWRS.",
+    "id": "TextMate",
+    "Owners": "trackd",
+    "Description": "Managed TextMate syntax highlighting with built-in output and optional Spectre or XenoAtom rendering.",
+    "Score": 80,
+    "Published": "2026-12-28T15:52:28.867"
+  },
+  {
+    "id": "SelectHtml",
+    "Owners": "brianary",
+    "Description": "Extracts content from an HTML document using an XPath expression.",
+    "Score": 80,
+    "Published": "2026-12-28T19:15:51.63"
+  },
+  {
+    "id": "AWS.Tools.BCMDashboards",
+    "Owners": "aws-dotnet-sdk-team",
+    "Description": "The BCMDashboards module of AWS Tools for PowerShell lets developers and administrators manage AWS Billing and Cost Management Dashboards from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
     "Score": 75,
-    "Published": "2026-12-27T19:07:28.753"
+    "Published": "2026-12-28T20:32:25.893"
   },
   {
-    "id": "Zstd",
-    "Owners": "MarkusMcNugen",
-    "Description": "Zstandard (zstd) compression for PowerShell. PowerShell has no zstd command of its own. .NET 11, under PowerShell 7.7, adds a zstd stream class; Windows PowerShell 5.1 and PowerShell 7.6 have neither. This module adds Compress-Zstd, Expand-Zstd and New-ZstdDictionary. They use libzstd 1.6.0, the reference implementation, which is part of the module. They work with files and with bytes in the pipeline, at levels 1 to 22, with up to 256 worker threads and with trained dictionaries. Every output has a checksum, and -MaxMemory limits the memory that a command uses. Bound directly to Rust with PoWerRuSt (pwrs), Rust bindings for writing PowerShell binary modules in the spirit of PyO3: the cmdlets are the library, not a wrapper over a command line. The module runs on Windows x64 and Arm64, in PowerShell 7.4 or later and in Windows PowerShell 5.1. It does not need the Visual C++ Redistributable. Source and issues: https://github.com/Variably-Constant/Zstd. PoWerRuSt: https://github.com/Variably-Constant/PWRS and https://crates.io/crates/PoWerRuSt.",
+    "id": "AWS.Tools.BCMRecommendedActions",
+    "Owners": "aws-dotnet-sdk-team",
+    "Description": "The BCMRecommendedActions module of AWS Tools for PowerShell lets developers and administrators manage AWS Billing And Cost Management Recommended Actions from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
     "Score": 75,
-    "Published": "2026-12-27T19:25:57.477"
+    "Published": "2026-12-28T20:32:01.29"
   },
   {
-    "id": "MSCKite.Azure.Platform",
-    "Owners": "MSc356Admin",
-    "Description": "Lightweight automation for Azure platform engineering, developer enablement, and cloud operations.",
+    "id": "AWS.Tools.ARCRegionswitch",
+    "Owners": "aws-dotnet-sdk-team",
+    "Description": "The ARCRegionswitch module of AWS Tools for PowerShell lets developers and administrators manage ARC - Region switch from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
     "Score": 75,
-    "Published": "2026-12-27T08:25:38.873"
+    "Published": "2026-12-28T20:33:06.26"
   },
   {
-    "id": "UnmanagedLayersAnalyser",
-    "Owners": "powerthomas",
-    "Description": "Finds, compares and removes unmanaged layers in Power Platform / Dataverse managed solutions. Guided or in a pipeline, signed in through Azure CLI, without an app registration.",
-    "Score": 70,
-    "Published": "2026-12-27T21:26:31.91"
+    "id": "AWS.Tools.BedrockAgentCoreControl",
+    "Owners": "aws-dotnet-sdk-team",
+    "Description": "The BedrockAgentCoreControl module of AWS Tools for PowerShell lets developers and administrators manage Amazon Bedrock AgentCore Control from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
+    "Score": 75,
+    "Published": "2026-12-28T20:32:21.383"
   },
   {
-    "id": "Test-BackupRestore",
-    "Owners": "Powerscripting",
-    "Description": "Ein erfolgreicher Backup-Job und ein bestandener Verify-Job auf dem Proxmox Backup Server sagen nur,\ndass die Daten unverändert gespeichert sind. Ob sich daraus eine lauffähige VM machen lässt, zeigt erst\neine Wiederherstellung. Dieses Skript übernimmt den mechanischen Teil davon:\n\n1. Es prüft, dass die Ziel-VMID frei ist, das Archiv existiert und der Zielspeicher VM-Datenträger\n   aufnehmen kann. Den Verifikationsstatus des PBS zeigt es im Ergebnis an.\n2. Es stellt das Backup unter der Ziel-VMID wieder her, mit neuer MAC-Adresse (unique) und ohne\n   automatischen Start. Eine vorhandene VM wird nie überschrieben, der Restore läuft mit force=0 und Proxmox lehnt eine belegte VMID selbst ab.\n3. Es trennt alle Netzwerkkarten der Test-VM (link_down), setzt onboot und protection auf 0 und\n   verhindert so, dass die Kopie im Produktivnetz auftaucht oder nach einem Neustart des Hosts startet.\n4. Mit -BootTest startet es die VM und wartet, bis der QEMU Guest Agent antwortet. Das beweist, dass\n   Betriebssystem und Agent hochkommen. Dienste und Anwendungsdaten prüft es nicht.\n5. Mit -Cleanup stoppt und löscht es die Test-VM samt Datenträgern wieder. Ohne -Cleanup bleibt sie zur\n   manuellen Prüfung erhalten.\n6. Mit -EvidencePath hängt es das Ergebnis an eine JSON-Datei an, auch wenn der Test fehlschlägt.\n   Invoke-BackupRecoverySuite liest sie als Restore-Nachweis.\n\nDie Spalte Ergebnis ist OK, wenn Restore und Boot-Test gelungen sind und nichts liegen geblieben ist. Ohne\n-BootTest steht dort Warnung: Der Restore lief, ob die VM startet, ist nicht belegt. Den Grund nennt die Spalte\nHinweis. Schlägt der Restore fehl, bricht das Skript mit einer Fehlermeldung ab.\n\nNur QEMU-VMs. Container-Backups lehnt das Skript ab.\n\n",
-    "Score": 70,
-    "Published": "2026-12-27T23:33:40.51"
+    "id": "AWS.Tools.BedrockAgentCore",
+    "Owners": "aws-dotnet-sdk-team",
+    "Description": "The BedrockAgentCore module of AWS Tools for PowerShell lets developers and administrators manage Amazon Bedrock AgentCore from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
+    "Score": 75,
+    "Published": "2026-12-28T20:31:46.703"
   },
   {
-    "id": "Trex",
-    "Owners": "MarkusMcNugen",
-    "Description": "TREX (Token Regular EXpression) is a regex-shaped pattern language over typed tokens. The lexer reads the input once into typed tokens and a pattern matches over them: a whole number, word, quoted string, IP address, URL, email address, timestamp, version and 17 more kinds are one atom each, and the whitespace between tokens is never written. A pattern can save a text under a name and require it again later, a balanced bracket group matches whole, and matching does not backtrack. Seventeen property axes measure the input at each position, and a pattern can use most of them as a condition.",
-    "Score": 70,
-    "Published": "2026-12-27T21:06:53.867"
+    "id": "AWS.Tools.AIOps",
+    "Owners": "aws-dotnet-sdk-team",
+    "Description": "The AIOps module of AWS Tools for PowerShell lets developers and administrators manage AWS AI Ops from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
+    "Score": 75,
+    "Published": "2026-12-28T20:32:07.547"
   },
   {
-    "id": "Get-UnmanagedLayers",
-    "Owners": "powerthomas",
-    "Description": "Replaced by the module UnmanagedLayersAnalyser. Finds, compares and removes unmanaged layers in Power Platform / Dataverse managed solutions. Runs interactively or in a pipeline and signs in through Azure CLI, without an app registration.",
-    "Score": 65,
-    "Published": "2026-12-27T21:33:05.23"
+    "id": "AWS.Tools.BackupSearch",
+    "Owners": "aws-dotnet-sdk-team",
+    "Description": "The BackupSearch module of AWS Tools for PowerShell lets developers and administrators manage AWS Backup Search from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
+    "Score": 75,
+    "Published": "2026-12-28T20:32:57.66"
   },
   {
-    "id": "PSWriteOffice",
-    "Owners": "Przemyslaw.Klys",
-    "Description": "PowerShell document automation for Office, PDF, Project, Access, EPUB, iWork, OneNote, Jupyter notebooks, OpenDocument, email, and text formats. Create, edit, inspect, and convert through OfficeIMO without Microsoft Office installed.",
-    "Score": 65,
-    "Published": "2026-12-27T21:05:17.807"
-  },
-  {
-    "id": "AdminByRequest",
-    "Owners": "colombeen,rousseauxy",
-    "Description": "Module to interact with the Admin by Request APIs",
-    "Score": 65,
-    "Published": "2026-12-27T15:00:20.473"
-  },
-  {
-    "id": "Get-VirtualizationLicenseInventory",
-    "Owners": "Powerscripting",
-    "Description": "Vor einem Wechsel der Virtualisierung oder einer Verlängerung fragt jeder Anbieter dieselben Zahlen ab, und\nsie liegen selten an einem Ort. Das Skript liest sie aus bis zu vier Quellen und rechnet nach den Regeln, die\nder Guide \"Lizenzen nach VMware\" beschreibt. Es ändert nichts.\n\nQuellen (beliebig kombinierbar):\n  -HyperVHost    Hyper-V-Hosts über WinRM: Sockel, Kerne, Cluster, VMs und ihr Gastbetriebssystem.\n  -ProxmoxServer Proxmox VE über die API mit einem API-Token (Rolle PVEAuditor für Benutzer und Token genügt).\n  -VCenter       vCenter oder ESXi über VMware PowerCLI, wenn das Modul installiert ist.\n  -InputCsv      Eigene Liste mit den Spalten Plattform;Cluster;Host;Sockel;Kerne;VMs;WindowsVMs für Hosts,\n                 die sich nicht abfragen lassen.\n\nJe Host rechnet das Skript:\n  - Windows Server: lizenziert werden alle physischen Kerne, mindestens 8 je Prozessor und 16 je Server\n    (Spalte WinKerne). Standard deckt damit 2 VMs, für je 2 weitere wird der Host erneut voll lizenziert\n    (Spalte StandardKerne). Datacenter deckt beliebig viele VMs (Spalte DatacenterKerne).\n  - Cluster: Jeder Host braucht Lizenzen für alle Windows-VMs, die auf ihm laufen dürfen. Das Skript rechnet\n    deshalb mit den Windows-VMs des ganzen Clusters (Spalte WindowsVMsLizenz). Mit -NoVmMobility zählt nur,\n    was gerade auf dem Host läuft.\n  - VMware (VVF, VCF): je Kern, mindestens 16 je Prozessor (Spalte VMwareKerne).\n  - Proxmox: Subscription je Sockel (Spalte ProxmoxSockel).\nMit -StandardPrice und -DatacenterPrice (Preis je 16-Kern-Paket aus deinem Angebot) kommt je Host der\ngünstigere Weg dazu. Ohne Preise bleibt es bei den Kernzahlen.\n\nAm Ende steht je Cluster und insgesamt eine Summenzeile.\n\n",
-    "Score": 60,
-    "Published": "2026-12-27T23:47:58.187"
+    "id": "AWS.Tools.BedrockDataAutomationRuntime",
+    "Owners": "aws-dotnet-sdk-team",
+    "Description": "The BedrockDataAutomationRuntime module of AWS Tools for PowerShell lets developers and administrators manage Runtime for Amazon Bedrock Data Automation from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).\r\nThe module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.\r\nThis version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.",
+    "Score": 75,
+    "Published": "2026-12-28T20:30:49.37"
   }
 ]
