@@ -1,72 +1,72 @@
 [
   {
-    "id": "Diagramma",
-    "Owners": "trackd",
-    "Description": "Draws Mermaid diagrams in the terminal and as SVG and PNG files, makes them from objects, and reads, checks and changes them. No browser, no Node.js, no network.",
-    "Score": 75,
-    "Published": "2027-01-01T00:03:20.567"
+    "id": "Celerium",
+    "Owners": "Celerium",
+    "Description": "Celerium PowerShell - Installs & imports every Celerium PowerShell wrapper (AutoTask, Auvik, DarkWebID, DattoBCDR, DattoEDR, DattoRMM, Duo, GitHub, Inky, ITGlue, KQM, MyITProcess, RocketCyber, SentinelOne, Shodan, & vPenTest) so that every function of every wrapper is available after a single import. Supports Windows PowerShell 5.1 and PowerShell 7+ on Windows, Linux, & macOS",
+    "Score": 80,
+    "Published": "2027-01-01T02:02:47.357"
   },
   {
-    "id": "PSDataRepository",
-    "Owners": "ondrej",
-    "Description": "One set of cmdlets for files, queues and secrets on disk, Azure Blob Storage, Azure Queue Storage, Azure Service Bus, Azure Key Vault, SFTP and FTPS. Verified copy and move between any two storages, encrypted archives, parallel transfers, and JSON, XML, CSV and YAML. Extensions add SharePoint Online, MongoDB and Excel.",
+    "id": "PSDSC",
+    "Owners": "GijsReijn",
+    "Description": "This module interacts with DSC v3 resources",
+    "Score": 80,
+    "Published": "2027-01-01T16:04:39.74"
+  },
+  {
+    "id": "AzAuth",
+    "Owners": "PalmEmanuel",
+    "Description": "A lightweight PowerShell module to handle Azure authentication, using the Azure.Identity MSAL library.",
+    "Score": 80,
+    "Published": "2027-01-01T17:09:56.263"
+  },
+  {
+    "id": "BridgeWatcher",
+    "Owners": "JCAP",
+    "Description": "Παρακολούθηση κατάστασης γεφυρών Ισθμίας & Ποσειδωνίας, με υποστήριξη OCR και ειδοποιήσεις Pushover.",
     "Score": 75,
-    "Published": "2026-12-31T23:46:52.22"
+    "Published": "2027-01-01T10:59:29.183"
   },
   {
     "id": "SelectXmlExtensions",
     "Owners": "brianary",
     "Description": "PowerShell cmdlets that Select-Xml can compose into pipelines",
     "Score": 75,
-    "Published": "2026-12-31T20:02:10.947"
+    "Published": "2027-01-01T22:17:59.867"
   },
   {
-    "id": "ScriptHub",
-    "Owners": "Matthew_Miles",
-    "Description": "ScriptHub: a modern WPF script browser for GitHub repos, local folders and network shares. Browse a scripts folder, read the code with syntax highlighting, fill in the parameters in a form, and run a script in a new PowerShell window, elevated when it needs to be. Runs on Windows PowerShell 5.1 and PowerShell 7. Start with: Start-ScriptHub -Owner <owner> -Repo <repo>",
+    "id": "AzBobbyTables",
+    "Owners": "PalmEmanuel",
+    "Description": "A module for handling Azure Table Storage operations by wrapping the Azure Data Tables SDK.",
+    "Score": 75,
+    "Published": "2027-01-01T17:37:20.56"
+  },
+  {
+    "id": "M365DeprecationScanner",
+    "Owners": "matej",
+    "Description": "Finds deprecated and retired Microsoft 365, Entra ID and Azure PowerShell commands (MSOnline, AzureAD, Exchange RPS, AzureRM, Azure AD Graph, ...) in your scripts and tells you what to use instead. Works as a command, as a PSScriptAnalyzer rule in VS Code and as a GitHub Action.",
     "Score": 70,
-    "Published": "2026-12-31T16:56:31.637"
+    "Published": "2027-01-01T23:20:21.61"
   },
   {
-    "id": "ElvUI",
-    "Owners": "PSModule.io",
-    "Description": "A PowerShell module for working with the ElvUI endpoints and update the ElvUI addon",
-    "Score": 70,
-    "Published": "2026-12-31T16:45:15.4"
+    "id": "SchoolLab",
+    "Owners": "tarqez",
+    "Description": "A PowerShell module for managing Windows 10 and 11 computer labs on a local network (LAN) from a single admin workstation, with no Active Directory required.\r\n\r\nKey Features:\r\n- Manage multiple named labs from the CLI\r\n- Power on computers via Wake-on-LAN, restart, shut down, check WinRM connectivity, and sync clocks via NTP\r\n- Create, update, disconnect, and cleanly remove shared local accounts and profiles\r\n- Run ad-hoc PowerShell script blocks or local .ps1 scripts across all lab computers (Invoke-LabCommand / lab)\r\n- Configure a dedicated lab prompt and terminal title (Initialize-LabShell)",
+    "Score": 65,
+    "Published": "2027-01-01T18:31:47.923"
   },
   {
-    "id": "ConsolaAbierta",
-    "Owners": "raycbn",
-    "Description": "Read-only commands that say which security fixes a Windows Server, Windows 11 or Windows 10 computer lacks, which are being exploited (CISA) and when each Microsoft product loses support. Data is downloaded from consolaabierta.com; nothing about your servers is sent. / Comandos de solo lectura: parches que faltan, fallos explotados y fin de soporte.",
-    "Score": 70,
-    "Published": "2026-12-31T09:15:22.7"
+    "id": "Bsn.Common",
+    "Owners": "soroshsabz",
+    "Description": "Shared internal helpers for the Bsn.* module family: operating system detection and common types.",
+    "Score": 65,
+    "Published": "2027-01-01T22:47:16.85"
   },
   {
-    "id": "Ghost",
-    "Owners": "GijsReijn",
-    "Description": "Community Ghost Admin API module: posts, pages, tags, members, tiers, images, files, themes, Markdown, local site.",
-    "Score": 70,
-    "Published": "2026-12-31T01:01:31.15"
-  },
-  {
-    "id": "PSMutant",
-    "Owners": "Taeke",
-    "Description": "Mutation testing for PowerShell. Injects small faults (flip -eq to -ne, $true to $false, N to N+1, drop -not) into your scripts using the PowerShell AST and reports how many your Pester suite catches - the metric line coverage cannot give you. Runs mutants in a throwaway sandbox so your source is never modified. Requires Pester 5.2.0 or later AT RUN TIME, and deliberately does not declare it as a RequiredModule: PSMutant runs under whichever Pester >= 5.2.0 you have loaded rather than importing one for you. Install Pester yourself if you do not already have it.",
-    "Score": 70,
-    "Published": "2026-12-31T10:30:35.02"
-  },
-  {
-    "id": "ABK.ConfigMgrToolkit",
-    "Owners": "anthonybuhnerkemper",
-    "Description": "Microsoft Configuration Manager (SCCM/MECM) admin functions: client health, deployments, content distribution, software update compliance, and client remediation. Windows only; requires the ConfigMgr console (ConfigurationManager module).",
-    "Score": 60,
-    "Published": "2026-12-31T20:08:54.28"
-  },
-  {
-    "id": "PowerShellUniversal.Component.Gantt.Demo",
-    "Owners": "Eizedev",
-    "Description": "Showcase app for PowerShellUniversal.Component.Gantt (docs: https://powershell-universal-components.eize.dev/gantt/demo/): a change in days, a server migration to edit, a rollout in rings and a roadmap, all with generated data.",
-    "Score": 60,
-    "Published": "2026-12-31T12:35:28.77"
+    "id": "PSSailpoint.MachineAccountRecommendation",
+    "Owners": "SailPoint",
+    "Description": "PSSailpoint.MachineAccountRecommendation - the PowerShell module for SailPoint Identity Security API - Machine Account Recommendation",
+    "Score": 65,
+    "Published": "2027-01-01T08:18:03.61"
   }
 ]
